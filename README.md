@@ -86,6 +86,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [GitHub Repositories](#github-repositories)
   - [GitHub Pull Request Monitor](#github-pull-request-monitor)
 - [Productivity](#productivity)
+  - [AI Code Review](#ai-code-review)
   - [ARM Template Viewer](#arm-template-viewer)
   - [Azure Cosmos DB](#azure-cosmos-db)
   - [Azure IoT Toolkit](#azure-iot-toolkit)
@@ -95,6 +96,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Create tests](#create-tests)
   - [Dendron](#dendron)
   - [Duplicate Action](#duplicate-action)
+  - [.env File Manager](#env-file-manager)
   - [Error Lens](#error-lens)
   - [Toggle](#toggle)
   - [ES7 React/Redux/GraphQL/React-Native snippets](#es7-reactreduxgraphqlreact-native-snippets)
@@ -111,10 +113,12 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Find-Jump](#find-jump)
   - [Kanban](#kanban)
   - [Live Server](#live-server)
+  - [Local Coding Time Tracker](#local-coding-time-tracker)
   - [Clipboard Manager](#clipboard-manager)
   - [ngrok for VSCode](#ngrok-for-vscode)
   - [Dotnet Core Test Explorer](#dotnet-core-test-explorer)
   - [i18n Ally](#i18n-ally)
+  - [i18n Translation Editor](#i18n-translation-editor)
   - [Instant Markdown](#instant-markdown)
   - [npm Intellisense](#npm-intellisense)
   - [Parameter Hints](#parameter-hints)
@@ -128,7 +132,9 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Project Dashboard](#project-dashboard)
   - [Rainbow CSV](#rainbow-csv)
   - [Remote Development](#remote-development)
+  - [REST API Client](#rest-api-client)
   - [REST Client](#rest-client)
+  - [SQLite Viewer & Editor](#sqlite-viewer--editor)
   - [Text Power Tools](#text-power-tools)
   - [Todo Tree](#todo-tree)
   - [Toggle Quotes](#toggle-quotes)
@@ -629,6 +635,12 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 
 # Productivity
 
+## [AI Code Review](https://marketplace.visualstudio.com/items?itemName=puzaricloud.ai-code-review-any-model)
+
+> Review uncommitted changes, a file or a selection before you commit, with your own API key (OpenAI, Anthropic, Google, DeepSeek) or a local model (Ollama, LM Studio). Findings show up as editor diagnostics. Free, Pro optional.
+
+![AI Code Review](https://puzaricloud.in/apps/ai-code-review/docs/screenshots/demo.gif)
+
 ## [ARM Template Viewer](https://marketplace.visualstudio.com/items?itemName=bencoleman.armview)
 
 > Displays a graphical preview of Azure Resource Manager (ARM) templates. The view will show all resources with the official Azure icons and also linkage between the resources.
@@ -676,6 +688,12 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 ## [Duplicate Action](https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-duplicate)
 
 > Ability to duplicate files and directories.
+
+## [.env File Manager](https://marketplace.visualstudio.com/items?itemName=puzaricloud.env-file-manager)
+
+> Syntax highlighting for every .env variant, one-click masking of secret values and duplicate-key warnings. Free, Pro optional.
+
+![.env File Manager](https://puzaricloud.in/apps/env-manager/docs/screenshots/1-highlight-hover.png)
 
 ## [Error Lens](https://marketplace.visualstudio.com/items?itemName=usernamehw.errorlens)
 
@@ -761,6 +779,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 ![live-server](https://raw.githubusercontent.com/ritwickdey/vscode-live-server/master/images/Screenshot/vscode-live-server-animated-demo.gif)
 
+## [Local Coding Time Tracker](https://marketplace.visualstudio.com/items?itemName=puzaricloud.coding-time-tracker-local)
+
+> Tracks coding time per project and language with no account. Data stays in local files on your machine. Free, Pro optional.
+
+![Local Coding Time Tracker](https://puzaricloud.in/apps/time-tracker/docs/screenshots/2-free-report.png)
+
 ## [Clipboard Manager](https://marketplace.visualstudio.com/items?itemName=EdgardMessias.clipboard-manager)
 
 > Keeps a history of your copies and cuts so you can pick any earlier entry to paste again.
@@ -782,6 +806,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > 🌍 All in one i18n extension for VSCode
 
 ![i18n Ally](https://raw.githubusercontent.com/antfu/i18n-ally/master/screenshots/overview.png)
+
+## [i18n Translation Editor](https://marketplace.visualstudio.com/items?itemName=puzaricloud.i18n-translation-editor)
+
+> Shows the real text next to t('key') and lists missing translations per language, for i18next, vue-i18n, next-intl and react-intl. Free, Pro optional.
+
+![i18n Translation Editor](https://puzaricloud.in/apps/i18n-editor/docs/screenshots/1-inline-preview-hover.png)
 
 ## [Instant Markdown](https://marketplace.visualstudio.com/items?itemName=dbankier.vscode-instant-markdown)
 
@@ -860,11 +890,23 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 ![Remote SSH extension at work](https://microsoft.github.io/vscode-remote-release/images/ssh-readme.gif)
 
+## [REST API Client](https://marketplace.visualstudio.com/items?itemName=puzaricloud.rest-api-client-local)
+
+> REST and GraphQL client inside VS Code. Collections are saved as JSON files in your repository, and it never asks you to sign in. Free, Pro optional.
+
+![REST API Client](https://puzaricloud.in/apps/rest-client/docs/screenshots/1-request.png)
+
 ## [REST Client](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
 
 > Allows you to send HTTP request and view the response in Visual Studio Code directly.
 
 ![Send HTTP request and view response animation](https://raw.githubusercontent.com/Huachao/vscode-restclient/master/images/usage.gif)
+
+## [SQLite Viewer & Editor](https://marketplace.visualstudio.com/items?itemName=puzaricloud.sqlite-viewer-editor)
+
+> Open .db and .sqlite files in VS Code: browse and filter tables of any size, run SQL and view the schema, with no native install. Free, Pro optional.
+
+![SQLite Viewer & Editor](https://puzaricloud.in/apps/sqlite-viewer/docs/screenshots/1-browse.png)
 
 ## [Text Power Tools](https://marketplace.visualstudio.com/items?itemName=qcz.text-power-tools)
 
