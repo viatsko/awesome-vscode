@@ -169,6 +169,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Editor Config for VS Code](#editor-config-for-vs-code)
   - [SFTP](#sftp)
   - [Highlight JSX/HTML tags](#highlight-jsxhtml-tags)
+  - [Hushavyr](#hushavyr)
   - [Indent Rainbow](#indent-rainbow)
   - [iTerm2 Theme Sync](#iterm2-theme-sync)
   - [Password Generator](#password-generator)
