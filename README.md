@@ -109,6 +109,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Import Cost](#import-cost)
   - [Jira and Bitbucket](#jira-and-bitbucket)
   - [Find-Jump](#find-jump)
+  - [Friendly File Explorer](#friendly-file-explorer)
   - [Kanban](#kanban)
   - [Live Server](#live-server)
   - [Clipboard Manager](#clipboard-manager)
@@ -748,6 +749,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 ## [Find-Jump](https://marketplace.visualstudio.com/items?itemName=usernamehw.find-jump)
 
 > Fast label-based cursor movement — jump to anywhere visible by typing a few characters (in the spirit of Atom's Jumpy).
+
+## [Friendly File Explorer](https://marketplace.visualstudio.com/items?itemName=wzy-777.friendly-explorer)
+
+> A Windows Explorer-style file manager for VS Code with image thumbnails, file-type icons, grid/list/recursive views, multi-select, move/delete, and New Folder; built for remote / SSH and cloud development.
+
+![Friendly File Explorer grid view](https://raw.githubusercontent.com/wzy-777/vscode-friendly-explorer/main/docs/screenshots/grid.png)
 
 ## [Kanban](https://marketplace.visualstudio.com/items?itemName=mkloubert.vscode-kanban)
 
