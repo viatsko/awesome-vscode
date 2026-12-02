@@ -1063,6 +1063,11 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 ![](https://camo.githubusercontent.com/010b886fb93f49c56e4c7308ba0a5a1aca8a2db7/68747470733a2f2f692e696d67626f782e636f6d2f4455584c467657372e676966)
 
+#### [Hushavyr](https://marketplace.visualstudio.com/items?itemName=mathias82.hushavyr)
+> Reviews code with local Ollama models and scans source for vulnerabilities and secrets from the VS Code Command Palette.
+
+![Hushavyr local code review in VS Code](https://raw.githubusercontent.com/mathias82/Hushavyr/main/docs/media/hushavyr-review-fix.gif)
+
 ## [Indent Rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow)
 
 > A simple extension to make indentation more readable.
