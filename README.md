@@ -720,6 +720,10 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 > Provides Git CodeLens information (most recent commit, # of authors), on-demand inline blame annotations, status bar blame information, file and blame history explorers, and commands to compare changes with the working tree or previous versions.
 
+## [AutoGit Sync](https://marketplace.visualstudio.com/items?itemName=AkshayKumarKN.autogit-sync)
+
+> Auto-syncs error-free code to GitHub on Ctrl+S with Gemini AI commit messages and Git LFS folder push.
+
 ![GitLens inline git information animation](https://raw.githubusercontent.com/gitkraken/vscode-gitlens/main/images/docs/revision-navigation.gif)
 
 ## [GitLab Workflow](https://marketplace.visualstudio.com/items?itemName=gitlab.gitlab-workflow)
