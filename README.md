@@ -169,6 +169,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Editor Config for VS Code](#editor-config-for-vs-code)
   - [SFTP](#sftp)
   - [Highlight JSX/HTML tags](#highlight-jsxhtml-tags)
+  - [Hushavyr](#hushavyr)
   - [Indent Rainbow](#indent-rainbow)
   - [iTerm2 Theme Sync](#iterm2-theme-sync)
   - [Password Generator](#password-generator)
@@ -1062,6 +1063,11 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > Highlights matching tags in the file.
 
 ![](https://camo.githubusercontent.com/010b886fb93f49c56e4c7308ba0a5a1aca8a2db7/68747470733a2f2f692e696d67626f782e636f6d2f4455584c467657372e676966)
+
+#### [Hushavyr](https://marketplace.visualstudio.com/items?itemName=mathias82.hushavyr)
+> Reviews code with local Ollama models and scans source for vulnerabilities and secrets from the VS Code Command Palette.
+
+![Hushavyr local code review in VS Code](https://raw.githubusercontent.com/mathias82/Hushavyr/main/docs/media/hushavyr-review-fix.gif)
 
 ## [Indent Rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow)
 
