@@ -1139,6 +1139,10 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 > View Word, Excel, PDF, Markdown and CSV files directly inside VS Code.
 
+## [CodeNeter](https://marketplace.visualstudio.com/items?itemName=codeneter.codeneter)
+
+> AI coding agent for VS Code that plans, builds, debugs and reviews code in your project. It asks before writing files or running commands.
+
 # Themes
 
 ## UI
