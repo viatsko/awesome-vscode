@@ -629,6 +629,10 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 
 # Productivity
 
+### [ClaimDiff](https://marketplace.visualstudio.com/items?itemName=claimdiff.claimdiff-vscode)
+
+> Verify what your AI coding agent (Cursor, Claude Code, VS Code) says it built against the real `git diff` — clickable feature-by-feature change guide with mismatch warnings (100% local).
+
 ## [ARM Template Viewer](https://marketplace.visualstudio.com/items?itemName=bencoleman.armview)
 
 > Displays a graphical preview of Azure Resource Manager (ARM) templates. The view will show all resources with the official Azure icons and also linkage between the resources.
