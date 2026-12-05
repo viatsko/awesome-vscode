@@ -99,6 +99,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Toggle](#toggle)
   - [ES7 React/Redux/GraphQL/React-Native snippets](#es7-reactreduxgraphqlreact-native-snippets)
     - [Gi](#gi)
+  - [Git Compass](#git-compass)
   - [Git History](#git-history)
   - [Git Project Manager](#git-project-manager)
   - [GitLink](#gitlink)
@@ -701,6 +702,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > Generating .gitignore files made easy.
 
 ![.gitignore generation animation](https://raw.githubusercontent.com/hasit/vscode-gi/master/assets/gi.gif)
+
+## [Git Compass](https://marketplace.visualstudio.com/items?itemName=Prashanthviru.git-compass)
+
+> Free, open-source Git toolkit: commit graph, inline blame, file and line history, worktrees, undo for any Git mistake, pre-push checks and a GitHub/GitLab pull request Launchpad. Works on private repositories without an account.
+
+![Git Compass commit graph and side bar](https://raw.githubusercontent.com/prashanthviru/git-compass/main/media/hero.gif)
 
 ## [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
 
