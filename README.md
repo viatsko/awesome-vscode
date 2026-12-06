@@ -358,6 +358,12 @@ Unlike some other editors, VS Code supports IntelliSense, linting, outline out-o
 ## C\#, ASP .NET and .NET Core
 
 - [C#](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp) - C# extension by [Microsoft](https://www.microsoft.com), read [official documentation](https://code.visualstudio.com/docs/languages/csharp) for the details
+
+#### [C# Dev Tools](https://marketplace.visualstudio.com/items?itemName=JakubKozera.csharp-dev-tools)
+> Free all-in-one C# and .NET toolkit for VS Code, Cursor, and VSCodium featuring a built-in Roslyn language server, Solution Explorer, NuGet Package Manager, Test Explorer, Blazor & Razor support, and an AI MCP server. [Documentation](https://jakubkozera.dev/csharp/)
+
+![C# Dev Tools](https://raw.githubusercontent.com/jakubkozera/vsc-csharp-dev-tools/refs/heads/main/public/videos/csharp-dev-tools-short.gif)
+
 - [C# Extensions](https://marketplace.visualstudio.com/items?itemName=jchannon.csharpextensions) - Provides extensions to the IDE that will speed up your development workflow.
 - [MSBuild Project Tools](https://marketplace.visualstudio.com/items?itemName=tintoy.msbuild-project-tools)
 - [VSCode Solution Explorer](https://marketplace.visualstudio.com/items?itemName=fernandoescolar.vscode-solution-explorer)
