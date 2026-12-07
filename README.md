@@ -63,6 +63,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
     - [Markdown All in One](#markdown-all-in-one)
     - [Markdown Emoji](#markdown-emoji)
     - [MEO](#meo)
+    - [MDStudio](#mdstudio)
   - [PHP](#php)
     - [PHP Tools](#php-tools)
     - [IntelliSense](#intellisense)
@@ -102,8 +103,10 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Git History](#git-history)
   - [Git Project Manager](#git-project-manager)
   - [GitLink](#gitlink)
+  - [GitLite](#gitlite)
   - [GitLens](#gitlens)
   - [GitLab Workflow](#gitlab-workflow)
+  - [ConflictMate](#conflictmate)
       - [Gradle Tasks](#gradle-tasks)
   - [Icon Fonts](#icon-fonts)
   - [Import Cost](#import-cost)
@@ -130,6 +133,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Remote Development](#remote-development)
   - [REST Client](#rest-client)
   - [Text Power Tools](#text-power-tools)
+  - [SnippetVault](#snippetvault)
   - [Todo Tree](#todo-tree)
   - [Toggle Quotes](#toggle-quotes)
   - [Typescript Destructure](#typescript-destructure)
@@ -499,6 +503,10 @@ With MATLAB installed:
 
 > A markdown editor with a single-tab live/source toggle for distraction-free writing.
 
+### [MDStudio](https://marketplace.visualstudio.com/items?itemName=LxStudio.mdstudio-lx)
+
+> Export Markdown to PDF, DOCX and EPUB locally in your editor — offline, no upload, MCP-callable export. Pro adds DOCX and EPUB.
+
 ## PHP
 
 ### [PHP Tools](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.phptools-vscode)
@@ -716,6 +724,10 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 ![GoTo current file online animation](https://raw.githubusercontent.com/qinezh/vscode-gitlink/master/images/how_to_use_it.gif)
 
+## [GitLite](https://marketplace.visualstudio.com/items?itemName=LxStudio.gitlite-lx)
+
+> Lightweight GitLens alternative: inline blame, file history timeline, and a simple diff viewer — fast, local, no bloat. Your code never leaves your machine.
+
 ## [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 
 > Provides Git CodeLens information (most recent commit, # of authors), on-demand inline blame annotations, status bar blame information, file and blame history explorers, and commands to compare changes with the working tree or previous versions.
@@ -724,6 +736,10 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 ## [GitLab Workflow](https://marketplace.visualstudio.com/items?itemName=gitlab.gitlab-workflow)
 > Adds a GitLab sidebar icon to view issues, merge requests and other GitLab resources.  You can also view the results of your GitLab CI/CD pipeline and check the syntax of your `.gitlab-ci.yml`.
+
+## [ConflictMate](https://marketplace.visualstudio.com/items?itemName=LxStudio.conflictmate-lx)
+
+> Resolve Git merge conflicts faster: structured conflict view, one-click ours/theirs/both, AI suggestions with your own key, and an MCP server entry for AI agents.
 
 #### [Gradle Tasks](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-gradle)
 
@@ -871,6 +887,10 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > All-in-one extension for text manipulation: filtering (grep), remove lines, insert number sequences and GUIDs, format content as table, change case, converting numbers and more. Great for finding information in logs and manipulating text.
 
 ![Text Power Tools](https://raw.githubusercontent.com/qcz/vscode-text-power-tools/89a1d9d7be3edfc9bcf112fe427c662655cb60cc/images/filtering.gif)
+
+## [SnippetVault](https://marketplace.visualstudio.com/items?itemName=LxStudio.snippetvault-lx)
+
+> Organize, search, and manage VS Code snippets locally — no cloud, no sync. Never lose a snippet again.
 
 ## [Todo Tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree)
 
