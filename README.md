@@ -115,6 +115,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [ngrok for VSCode](#ngrok-for-vscode)
   - [Dotnet Core Test Explorer](#dotnet-core-test-explorer)
   - [i18n Ally](#i18n-ally)
+  - [LocaleGuard](#localeguard)
   - [Instant Markdown](#instant-markdown)
   - [npm Intellisense](#npm-intellisense)
   - [Parameter Hints](#parameter-hints)
@@ -782,6 +783,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > 🌍 All in one i18n extension for VSCode
 
 ![i18n Ally](https://raw.githubusercontent.com/antfu/i18n-ally/master/screenshots/overview.png)
+
+## [LocaleGuard](https://marketplace.visualstudio.com/items?itemName=raiden-171.localeguard)
+
+> Finds missing keys, placeholder mismatches and broken ICU in JSON, ARB, PO, Android XML, iOS .strings and YAML locale files
+
+![LocaleGuard](https://raw.githubusercontent.com/Raiden-171/localeguard-action/main/media/localeguard-vscode-problems.png)
 
 ## [Instant Markdown](https://marketplace.visualstudio.com/items?itemName=dbankier.vscode-instant-markdown)
 
