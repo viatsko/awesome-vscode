@@ -91,6 +91,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Azure IoT Toolkit](#azure-iot-toolkit)
   - [Bookmarks](#bookmarks)
   - [Microsoft Edge Tools](#microsoft-edge-tools)
+  - [Code-XR](#code-xr)
   - [Color Tabs](#color-tabs)
   - [Create tests](#create-tests)
   - [Dendron](#dendron)
@@ -654,6 +655,12 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 ## [Microsoft Edge Tools](https://marketplace.visualstudio.com/items?itemName=ms-edgedevtools.vscode-edge-devtools)
 
 > Use the Microsoft Edge browser's DevTools (Elements, Network, Console) and an in-editor browser preview directly inside VS Code.
+
+## [Code-XR](https://marketplace.visualstudio.com/items?itemName=aMonteSl.code-xr)
+
+> Analyzes your code as you edit and renders its metrics as a live 3D scene you can explore in the browser or in VR: your files as a 3D code city, a navigable dependency graph, and your Git history compared side by side or replayed commit by commit. Open source (GPLv3).
+
+![Code-XR analysis demo](https://raw.githubusercontent.com/Code-XR-Project/Code-XR/master/media/v1.2.0/videos/normal/normal_analysis_demo.gif)
 
 ## [Color Tabs](https://marketplace.visualstudio.com/items?itemName=orepor.color-tabs-vscode-ext)
 
