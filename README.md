@@ -110,6 +110,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Jira and Bitbucket](#jira-and-bitbucket)
   - [Find-Jump](#find-jump)
   - [Kanban](#kanban)
+  - [LabShelf](#labshelf)
   - [Live Server](#live-server)
   - [Clipboard Manager](#clipboard-manager)
   - [ngrok for VSCode](#ngrok-for-vscode)
@@ -754,6 +755,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 ![kanban](https://raw.githubusercontent.com/mkloubert/vscode-kanban/master/img/demo1.gif)
 
 > Simple Kanban board for use in Visual Studio Code, with time tracking and Markdown support.
+
+## [LabShelf](https://marketplace.visualstudio.com/items?itemName=LabShelf.labshelf)
+
+![LabShelf](https://raw.githubusercontent.com/labshelf/labshelf/main/packages/vscode/marketplace/gif-1-paper-to-manuscript.gif)
+
+> Paper library, computational notes and LaTeX/Typst writing in VS Code. Cite a passage, hover to see why you cited it. Local-first.
 
 ## [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
 
