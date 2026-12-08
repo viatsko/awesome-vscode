@@ -629,7 +629,7 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 
 # Productivity
 
-### [ClaimDiff](https://marketplace.visualstudio.com/items?itemName=claimdiff.claimdiff-vscode)
+### [Git Diff & AI Code Review · ClaimDiff](https://marketplace.visualstudio.com/items?itemName=claimdiff.claimdiff-vscode)
 
 > Verify what your AI coding agent (Cursor, Claude Code, VS Code) says it built against the real `git diff` — clickable feature-by-feature change guide with mismatch warnings (100% local).
 
