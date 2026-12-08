@@ -480,7 +480,7 @@ With MATLAB installed:
 
 ## Markdown
 
-### [Inkmap](https://marketplace.visualstudio.com/items?itemName=inkmap.inkmap-vscode)
+### [Markdown Mindmap · Inkmap](https://marketplace.visualstudio.com/items?itemName=inkmap.inkmap-vscode)
 
 > Interactive two-way editable Markdown mind map (Markmap alternative) and inline Mermaid flowchart editor with live `.md` sync, KaTeX math, and 9 layouts.
 
