@@ -90,7 +90,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Azure Cosmos DB](#azure-cosmos-db)
   - [Azure IoT Toolkit](#azure-iot-toolkit)
   - [Bookmarks](#bookmarks)
-  - [BothPage](#bothpage)
+  - [Markdown Notes & Agent Memory · BothPage](#markdown-notes--agent-memory--bothpage)
   - [Microsoft Edge Tools](#microsoft-edge-tools)
   - [Color Tabs](#color-tabs)
   - [Create tests](#create-tests)
@@ -652,7 +652,7 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 
 > Mark lines and jump to them
 
-## [BothPage](https://marketplace.visualstudio.com/items?itemName=bothpage.bothpage-vscode)
+## [Markdown Notes & Agent Memory · BothPage](https://marketplace.visualstudio.com/items?itemName=bothpage.bothpage-vscode)
 
 > Local Markdown + Git notes and AI agent memory co-maintained with your coding agents — offline hybrid semantic search, concise pyramid notes, and human-approved edits.
 
