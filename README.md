@@ -697,6 +697,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 ![es7-reactreduxgraphqlreact-native-snippets](https://user-images.githubusercontent.com/37667437/46757404-aa365800-cce7-11e8-80ca-9207b7a68dea.png)
 
+## [Geared](https://marketplace.visualstudio.com/items?itemName=dariusoh.geared)
+
+> Customize VS Code from one place: GUI Studio, layout presets, 3-color Theme Forge, chord-safe shortcuts & macros, split/external terminal layouts, focus follows mouse, extension startup audits, and shareable `.vscode/geared.json` configs (also on Eclipse Open VSX).
+
+![Geared](https://raw.githubusercontent.com/dariusoh/geared/main/site/demos/theme-forge-and-presets.gif)
+
 ### [Gi](https://marketplace.visualstudio.com/items?itemName=rubbersheep.gi)
 > Generating .gitignore files made easy.
 
