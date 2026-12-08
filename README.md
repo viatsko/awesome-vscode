@@ -90,7 +90,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Azure Cosmos DB](#azure-cosmos-db)
   - [Azure IoT Toolkit](#azure-iot-toolkit)
   - [Bookmarks](#bookmarks)
-  - [WarmPass](#warmpass)
+  - [AI Context & Session Memory · WarmPass](#ai-context--session-memory--warmpass)
   - [Microsoft Edge Tools](#microsoft-edge-tools)
   - [Color Tabs](#color-tabs)
   - [Create tests](#create-tests)
@@ -652,7 +652,7 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 
 > Mark lines and jump to them
 
-## [WarmPass](https://marketplace.visualstudio.com/items?itemName=inkmap.warmpass-vscode)
+## [AI Context & Session Memory · WarmPass](https://marketplace.visualstudio.com/items?itemName=inkmap.warmpass-vscode)
 
 > Switch AI coding agents without cold starts or 100k-token pasted transcripts — 100% local read-only session rescue and `< 1,500-token` handoff capsule across VS Code, Cursor, Claude Code, Codex, DeepSeek Harness, and Antigravity.
 
