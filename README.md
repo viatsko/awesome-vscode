@@ -90,6 +90,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Azure Cosmos DB](#azure-cosmos-db)
   - [Azure IoT Toolkit](#azure-iot-toolkit)
   - [Bookmarks](#bookmarks)
+  - [KeepFix](#keepfix)
   - [Microsoft Edge Tools](#microsoft-edge-tools)
   - [Color Tabs](#color-tabs)
   - [Create tests](#create-tests)
@@ -650,6 +651,12 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 ## [Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks)
 
 > Mark lines and jump to them
+
+## [KeepFix](https://marketplace.visualstudio.com/items?itemName=inkmap.keepfix-vscode)
+
+> Keep bug fixes alive while coding agents refactor: guards are mined from Git history, and a deleted or reordered fix is flagged inline. Runs locally.
+
+![KeepFix](https://www.zhiyuanv.com/gifs/demo-keepfix-en.gif)
 
 ## [Microsoft Edge Tools](https://marketplace.visualstudio.com/items?itemName=ms-edgedevtools.vscode-edge-devtools)
 
