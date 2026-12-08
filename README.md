@@ -90,7 +90,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Azure Cosmos DB](#azure-cosmos-db)
   - [Azure IoT Toolkit](#azure-iot-toolkit)
   - [Bookmarks](#bookmarks)
-  - [WireDag](#wiredag)
+  - [Visual Modular Workflow & DAG · WireDag](#visual-modular-workflow--dag--wiredag)
   - [Microsoft Edge Tools](#microsoft-edge-tools)
   - [Color Tabs](#color-tabs)
   - [Create tests](#create-tests)
@@ -652,7 +652,7 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 
 > Mark lines and jump to them
 
-## [WireDag](https://marketplace.visualstudio.com/items?itemName=wiredag.wiredag-vscode)
+## [Visual Modular Workflow & DAG · WireDag](https://marketplace.visualstudio.com/items?itemName=wiredag.wiredag-vscode)
 
 > Visual workflow canvas for polyglot experiment DAGs (`*.wiredag.yaml`): incremental reruns and contract/leakage checks. Runs locally.
 
