@@ -933,6 +933,8 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 > Ask questions about your code and get answers with sources: local-first hybrid code search, change review and project memory, using your own model.
 
+![Brokspace search](https://raw.githubusercontent.com/brokspace/vscode/dd706625a2bff3539195bdb2988e80d005c4558f/docs/images/search.gif)
+
 # Formatting & Beautification
 
 ## [Better Align](https://marketplace.visualstudio.com/items?itemName=wwm.better-align)
