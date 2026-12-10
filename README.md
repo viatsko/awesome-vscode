@@ -92,6 +92,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Bookmarks](#bookmarks)
   - [Microsoft Edge Tools](#microsoft-edge-tools)
   - [Color Tabs](#color-tabs)
+  - [Visual UI Editor & Design System · DomCraft](#visual-ui-editor--design-system--domcraft)
   - [Create tests](#create-tests)
   - [Dendron](#dendron)
   - [Duplicate Action](#duplicate-action)
@@ -660,6 +661,12 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 > An extension for big projects or monorepos that colors your tab/titlebar based on the current package
 
 ![Color your tabs and/or titlebar based on regex](https://raw.githubusercontent.com/oreporan/color-tabs-vscode/master/docs/coverGif.gif)
+
+## [Visual UI Editor & Design System · DomCraft](https://marketplace.visualstudio.com/items?itemName=inkmap.domcraft-vscode)
+
+> Checks contrast in local HTML, JSX, Vue, and CSS, points at the source line, and writes a patch. Runs locally.
+
+![DomCraft](https://www.zhiyuanv.com/gifs/demo-domcraft-en.gif)
 
 ## [Create tests](https://marketplace.visualstudio.com/items?itemName=hardikmodha.create-tests)
 
