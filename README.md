@@ -140,6 +140,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Keploy](#keploy)
   - [SemanticDiff](#semanticdiff)
   - [Trunk](#trunk)
+  - [Code Security, SAST & SBOM · ShipShield](#code-security-sast--sbom--shipshield)
   - [Peacock](#peacock)
   - [GitHub Copilot](#github-copilot)
 - [Formatting & Beautification](#formatting--beautification)
@@ -919,6 +920,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 ## [Trunk](https://marketplace.visualstudio.com/items?itemName=Trunk.io)
 
 > Meta-linter and formatter that runs and manages many linters/formatters from one config, plus check, test and merge tooling.
+
+## [Code Security, SAST & SBOM · ShipShield](https://marketplace.visualstudio.com/items?itemName=inkmap.shipshield-vscode)
+
+> Scans a local repo for secrets and suspicious dependencies, runs CWE rules, and writes a CycloneDX SBOM. Runs locally.
+
+![ShipShield](https://www.zhiyuanv.com/gifs/demo-shipshield-en.gif)
 
 ## [Peacock](https://marketplace.visualstudio.com/items?itemName=johnpapa.vscode-peacock)
 
