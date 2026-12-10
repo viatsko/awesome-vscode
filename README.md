@@ -179,6 +179,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Runner](#runner)
   - [SVG](#svg)
   - [Text Marker (Highlighter)](#text-marker-highlighter)
+  - [Tock the Tinkerer](#tock-the-tinkerer)
   - [Interface generator](#interface-generator)
   - [JFrog](#jfrog)
   - [SARIF Explorer](#sarif-explorer)
@@ -1118,6 +1119,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > Highlight multiple text patterns with different colors at the same time. Highlighting a single text pattern can be done with the editor's search functionality, but it cannot highlight multiple patterns at the same time, and this is where this extension comes handy.
 
 ![Text Marker (Highlighter)](https://raw.githubusercontent.com/ryu1kn/vscode-text-marker/master/images/animations/public.gif)
+
+## [Tock the Tinkerer](https://marketplace.visualstudio.com/items?itemName=kimurphy.tock-the-tinkerer)
+
+> A pixel-art wind-up tinkerer who works when you do, building a robot for every ticket while you code, with a sarcastic kettle for company.
+
+![Tock the Tinkerer](https://raw.githubusercontent.com/KiMurphy/tock/main/images/trailer.gif)
 
 ## [Interface generator](https://marketplace.visualstudio.com/items?itemName=dotup.dotup-vscode-interface-generator)
 
