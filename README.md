@@ -93,6 +93,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Microsoft Edge Tools](#microsoft-edge-tools)
   - [Color Tabs](#color-tabs)
   - [Create tests](#create-tests)
+  - [Visual QA, E2E & Regression · ProofStage](#visual-qa-e2e--regression--proofstage)
   - [Dendron](#dendron)
   - [Duplicate Action](#duplicate-action)
   - [Error Lens](#error-lens)
@@ -666,6 +667,12 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 > An extension to quickly generate test files.
 
 ![Create tests extension animation](https://media.giphy.com/media/1iqPhENd8SLd9SggeX/giphy.gif)
+
+## [Visual QA, E2E & Regression · ProofStage](https://marketplace.visualstudio.com/items?itemName=inkmap.proofstage-vscode)
+
+> Diffs local screenshots, turns a written journey into a Playwright test, and keeps failed requests next to the steps. Runs locally.
+
+![ProofStage](https://www.zhiyuanv.com/gifs/demo-proofstage-en.gif)
 
 ## [Dendron](https://marketplace.visualstudio.com/items?itemName=dendron.dendron)
 
