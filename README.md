@@ -115,6 +115,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [ngrok for VSCode](#ngrok-for-vscode)
   - [Dotnet Core Test Explorer](#dotnet-core-test-explorer)
   - [i18n Ally](#i18n-ally)
+  - [i18n Ally Matrix & Locale Sync · GlotGrid](#i18n-ally-matrix--locale-sync--glotgrid)
   - [Instant Markdown](#instant-markdown)
   - [npm Intellisense](#npm-intellisense)
   - [Parameter Hints](#parameter-hints)
@@ -782,6 +783,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > 🌍 All in one i18n extension for VSCode
 
 ![i18n Ally](https://raw.githubusercontent.com/antfu/i18n-ally/master/screenshots/overview.png)
+
+## [i18n Ally Matrix & Locale Sync · GlotGrid](https://marketplace.visualstudio.com/items?itemName=inkmap.glotgrid-vscode)
+
+> Checks local JSON, YAML, ARB, XCStrings, and XML copy for missing translations and hardcoded strings. Runs locally.
+
+![GlotGrid](https://www.zhiyuanv.com/gifs/demo-glotgrid-en.gif)
 
 ## [Instant Markdown](https://marketplace.visualstudio.com/items?itemName=dbankier.vscode-instant-markdown)
 
