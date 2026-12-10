@@ -137,6 +137,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Timing](#timing)
   - [httpYac](#httpyac)
   - [DevDb](#devdb)
+  - [Database GUI, ER & SQL Guard · SchemaDock](#database-gui-er--sql-guard--schemadock)
   - [Keploy](#keploy)
   - [SemanticDiff](#semanticdiff)
   - [Trunk](#trunk)
@@ -907,6 +908,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 ## [DevDb](https://marketplace.visualstudio.com/items?itemName=damms005.devdb)
 
 > A zero-config database GUI that auto-loads and lets you browse your database directly inside VS Code.
+
+## [Database GUI, ER & SQL Guard · SchemaDock](https://marketplace.visualstudio.com/items?itemName=inkmap.schemadock-vscode)
+
+> Draws a local ER diagram for SQL, Prisma, and Drizzle, scores migration risk, and dry-runs SQL in SQLite. Runs locally.
+
+![SchemaDock](https://www.zhiyuanv.com/gifs/demo-schemadock-en.gif)
 
 ## [Keploy](https://marketplace.visualstudio.com/items?itemName=Keploy.keployio)
 
