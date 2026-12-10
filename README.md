@@ -127,6 +127,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Project Manager](#project-manager)
   - [Project Dashboard](#project-dashboard)
   - [Rainbow CSV](#rainbow-csv)
+  - [Data Wrangler, Excel & BI · SheetForge](#data-wrangler-excel--bi--sheetforge)
   - [Remote Development](#remote-development)
   - [REST Client](#rest-client)
   - [Text Power Tools](#text-power-tools)
@@ -853,6 +854,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > Highlight columns in comma, tab, semicolon and pipe separated files, consistency check and linting with CSVLint, multi-cursor column editing, column trimming and realignment, and SQL-style querying with RBQL.
 
 ![Rainbow CSV](https://i.imgur.com/PRFKVIN.png)
+
+## [Data Wrangler, Excel & BI · SheetForge](https://marketplace.visualstudio.com/items?itemName=inkmap.sheetforge-vscode)
+
+> Reads and writes local CSV, JSONL, and formula xlsx files, and writes column stats, join checks, and SVG charts. Runs locally.
+
+![SheetForge](https://www.zhiyuanv.com/gifs/demo-sheetforge-en.gif)
 
 ## [Remote Development](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)
 
