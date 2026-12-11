@@ -181,6 +181,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Text Marker (Highlighter)](#text-marker-highlighter)
   - [Interface generator](#interface-generator)
   - [JFrog](#jfrog)
+  - [JSON & CSV Bench](#json--csv-bench)
   - [SARIF Explorer](#sarif-explorer)
   - [Document Viewer](#document-viewer)
 - [Themes](#themes)
@@ -1130,6 +1131,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > Adds JFrog Xray scanning of project dependencies to your VS Code IDE. It allows developers to view panels displaying vulnerability information about the components and their dependencies directly in their VS Code IDE. The extension also allows developers to track the status of the code while it is being built, tested and scanned on the CI server.
 
 ![JFrog](https://raw.githubusercontent.com/jfrog/jfrog-vscode-extension/master/resources/readme/introduction.png)
+
+## [JSON & CSV Bench](https://marketplace.visualstudio.com/items?itemName=woodbetweenstudio.json-csv-bench)
+
+> View CSV or a JSON array as a table, convert JSON to CSV and back, and format, validate and repair JSON. Runs locally with no network access.
+
+![JSON & CSV Bench](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/screenshots/json-csv-bench-1-csv-table-preview.png)
 
 ## [SARIF Explorer](https://marketplace.visualstudio.com/items?itemName=trailofbits.sarif-explorer)
 
