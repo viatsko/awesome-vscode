@@ -142,6 +142,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Trunk](#trunk)
   - [Peacock](#peacock)
   - [GitHub Copilot](#github-copilot)
+  - [EvalDiff](#evaldiff)
 - [Formatting & Beautification](#formatting--beautification)
   - [Better Align](#better-align)
   - [Auto Rename Tag](#auto-rename-tag)
@@ -927,6 +928,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 ## [GitHub Copilot](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot)
 
 > AI pair programmer that suggests whole lines and functions as you type, with an in-editor chat.
+
+## [EvalDiff](https://marketplace.visualstudio.com/items?itemName=miaodui.evaldiff-workbench)
+
+> Local, zero-dependency JSONL/Promptfoo/DeepEval/Langfuse LLM eval diff workbench and CI regression gate.
+
+![EvalDiff side-by-side IDE diff](https://raw.githubusercontent.com/miaoduitw-creator/evaldiff-workbench/main/media/evaldiff-ide-diff.png)
 
 # Formatting & Beautification
 
