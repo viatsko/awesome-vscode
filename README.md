@@ -79,6 +79,8 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Ruby](#ruby)
   - [Rust](#rust)
   - [Terraform](#terraform)
+  - [X++](#x)
+    - [F&O Studio](#fo-studio)
 - [GitHub](#github)
   - [GitHub Pull Requests and Issues](#github-pull-requests-and-issues)
   - [GistPad](#gistpad)
@@ -600,6 +602,13 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 ## Terraform
 
 - [Terraform](https://marketplace.visualstudio.com/items?itemName=hashicorp.terraform) - Syntax highlighting, linting, formatting, and validation for Hashicorp's Terraform
+
+## X++
+
+### [F&O Studio](https://marketplace.visualstudio.com/items?itemName=MNazmi.xpp-vscode)
+> Dynamics 365 Finance and Operations (D365FO) X++ development without Visual Studio: Application Explorer, element and form designers, X++ code navigation including Chain of Command, build, deploy and debugging on unified developer environments, plus agent tools for GitHub Copilot.
+
+![F&O Studio: Peek Implementations of a method's Chain of Command extensions](https://raw.githubusercontent.com/nazmolla/xpp-vscode/main/docs/images/implementations.png)
 
 # GitHub
 
