@@ -87,6 +87,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [GitHub Pull Request Monitor](#github-pull-request-monitor)
 - [Productivity](#productivity)
   - [ARM Template Viewer](#arm-template-viewer)
+  - [Autotouch AI](#autotouch-ai)
   - [Azure Cosmos DB](#azure-cosmos-db)
   - [Azure IoT Toolkit](#azure-iot-toolkit)
   - [Bookmarks](#bookmarks)
@@ -634,6 +635,10 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 > Displays a graphical preview of Azure Resource Manager (ARM) templates. The view will show all resources with the official Azure icons and also linkage between the resources.
 
 ![Displays a graphical preview of Azure Resource Manager (ARM) templates](https://raw.githubusercontent.com/benc-uk/armview-vscode/master/assets/readme/screen1.png)
+
+## [Autotouch AI](https://marketplace.visualstudio.com/items?itemName=autotouch-ai.autotouch-ai)
+
+> Official Autotouch AI extension for VS Code, Cursor, and Windsurf — automatically registers the hosted Autotouch remote MCP server and adds Command Palette actions to search B2B leads and companies.
 
 ## [Azure Cosmos DB](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-cosmosdb)
 
