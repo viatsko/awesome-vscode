@@ -480,6 +480,12 @@ With MATLAB installed:
 
 ## Markdown
 
+### [Inkmap](https://marketplace.visualstudio.com/items?itemName=inkmap.inkmap-vscode)
+
+> Turn plain-text Markdown (`.md` / `.markmap.md`) into a byte-preserving two-way editable mind map, visual Mermaid flowchart editor, and `Cmd/Ctrl+V` clipboard screenshot workspace.
+
+![Inkmap](https://www.zhiyuanv.com/gifs/demo-sync-en.gif)
+
 ### [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint)
 
 > Linter for [markdownlint](https://github.com/DavidAnson/markdownlint).
