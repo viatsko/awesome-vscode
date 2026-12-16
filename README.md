@@ -183,6 +183,9 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [JFrog](#jfrog)
   - [SARIF Explorer](#sarif-explorer)
   - [Document Viewer](#document-viewer)
+  - [EnvGuard](#envguard)
+  - [LogLens](#loglens)
+  - [SchemaSnap](#schemasnap)
 - [Themes](#themes)
   - [UI](#ui)
   - [Syntax](#syntax-1)
@@ -1138,6 +1141,18 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 ## [Document Viewer](https://marketplace.visualstudio.com/items?itemName=SyncfusionInc.Document-Viewer-VSCode-Extensions)
 
 > View Word, Excel, PDF, Markdown and CSV files directly inside VS Code.
+
+## [EnvGuard](https://marketplace.visualstudio.com/items?itemName=ahguldas.envguard-secret-masker)
+
+> 1-click live masking of `.env` secrets during screen shares, plus `.env.example` drift & duplicate key diagnostics (zero runtime dependencies).
+
+## [LogLens](https://marketplace.visualstudio.com/items?itemName=ahguldas.loglens-json-log-inspector)
+
+> Turns raw Pino, Winston, Docker, and NDJSON log files into a color-coded, filterable table inside VS Code.
+
+## [SchemaSnap](https://marketplace.visualstudio.com/items?itemName=ahguldas.schemasnap-json-codegen)
+
+> Generates TypeScript interfaces, Zod schemas, Python Pydantic v2 models, Go structs, SQL DDL, and JSON Schema from JSON or live REST APIs in one click.
 
 # Themes
 
