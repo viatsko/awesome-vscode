@@ -141,6 +141,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [SemanticDiff](#semanticdiff)
   - [Trunk](#trunk)
   - [Peacock](#peacock)
+  - [Plainwire](#plainwire)
   - [GitHub Copilot](#github-copilot)
 - [Formatting & Beautification](#formatting--beautification)
   - [Better Align](#better-align)
@@ -923,6 +924,10 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 ## [Peacock](https://marketplace.visualstudio.com/items?itemName=johnpapa.vscode-peacock)
 
 > Subtly change the color of your VS Code workspace — ideal for telling apart identical windows or monorepo projects.
+
+## [Plainwire](https://marketplace.visualstudio.com/items?itemName=shuraim.plainwire)
+> Git-native API client for REST, GraphQL, WebSocket, SSE, Socket.IO, and gRPC. Requests are plain JSON files in your repo — no account, no telemetry, works offline. Imports Postman, Thunder Client, Insomnia, Bruno, HAR, and OpenAPI; includes a CLI runner for CI and an MCP server for AI agents.
+![Plainwire](https://raw.githubusercontent.com/Shuraim66/plainwire/main/images/01-editor-response.png)
 
 ## [GitHub Copilot](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot)
 
