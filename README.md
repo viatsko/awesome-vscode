@@ -673,6 +673,12 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 
 ![dendron.dendron](https://foundation-prod-assetspublic53c57cce-8cpvgjldwysl.s3-us-west-2.amazonaws.com/assets/images/graph-intro.gif)
 
+## [NoteHandoff](https://marketplace.visualstudio.com/items?itemName=inkmap.noterecall-vscode)
+
+> Quick-capture notes, ideas and todos inside VS Code; AI files them, and questions are answered from your own notes with citations. Notes stay on your machine, and a todo can be handed to Claude or Antigravity.
+
+![NoteHandoff](https://www.zhiyuanv.com/gifs/demo-noterecall-en.gif)
+
 ## [Duplicate Action](https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-duplicate)
 
 > Ability to duplicate files and directories.
