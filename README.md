@@ -117,6 +117,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [i18n Ally](#i18n-ally)
   - [Instant Markdown](#instant-markdown)
   - [npm Intellisense](#npm-intellisense)
+  - [Pair With Me](#pair-with-me)
   - [Parameter Hints](#parameter-hints)
   - [Partial Diff](#partial-diff)
     - [Paste JSON as Code](#paste-json-as-code)
@@ -794,6 +795,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > Visual Studio Code plugin that autocompletes npm modules in import statements.
 
 ![npm-intellisense](https://raw.githubusercontent.com/ChristianKohler/NpmIntellisense/master/images/auto_complete.gif)
+
+## [Pair With Me](https://marketplace.visualstudio.com/items?itemName=pairwithme.pairwithme)
+
+> Live pair programming for people who still type their own code. Edit the same project together across VS Code (and forks) and IntelliJ-platform IDEs, each in your own editor. Shared terminals, follow mode, end-to-end encrypted.
+
+![Pair With Me: VS Code and IntelliJ IDEA editing the same file together](https://pairwithme.dev/static/readme-cross-ide.png)
 
 ## [Parameter Hints](https://marketplace.visualstudio.com/items?itemName=DominicVonk.parameter-hints)
 
