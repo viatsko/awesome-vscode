@@ -129,6 +129,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Rainbow CSV](#rainbow-csv)
   - [Remote Development](#remote-development)
   - [REST Client](#rest-client)
+  - [SpecForge: OpenAPI Contract Diff & Mock Preview](#specforge-openapi-contract-diff--mock-preview)
   - [Text Power Tools](#text-power-tools)
   - [Todo Tree](#todo-tree)
   - [Toggle Quotes](#toggle-quotes)
@@ -865,6 +866,10 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > Allows you to send HTTP request and view the response in Visual Studio Code directly.
 
 ![Send HTTP request and view response animation](https://raw.githubusercontent.com/Huachao/vscode-restclient/master/images/usage.gif)
+
+## [SpecForge: OpenAPI Contract Diff & Mock Preview](https://marketplace.visualstudio.com/items?itemName=specforge.specforge-openapi-diff)
+
+> Local-first OpenAPI 3.x, Swagger 2.0, and JSON Schema breaking-change diff and deterministic mock JSON preview inside VS Code with zero network uploads.
 
 ## [Text Power Tools](https://marketplace.visualstudio.com/items?itemName=qcz.text-power-tools)
 
