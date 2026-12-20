@@ -904,6 +904,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 > Send HTTP, REST, GraphQL, gRPC, WebSocket and MQTT requests directly from VS Code.
 
+## [DB Navigator](https://marketplace.visualstudio.com/items?itemName=k1yr5.db-navigator)
+
+> Browse MySQL, PostgreSQL, and SQLite databases, inspect table schemas, preview rows, and run SQL queries directly inside VS Code.
+
+![DB Navigator](https://raw.githubusercontent.com/k1yr5/vscode-db-navigator/main/docs/images/table-preview.png)
+
 ## [DevDb](https://marketplace.visualstudio.com/items?itemName=damms005.devdb)
 
 > A zero-config database GUI that auto-loads and lets you browse your database directly inside VS Code.
