@@ -207,7 +207,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
     - [Mno by u29dc](#mno-by-u29dc)
     - [Omni by Rocketseat](#omni-by-rocketseat)
     - [One Monokai by azemoh](#one-monokai-by-azemoh)
-    - [OneDark-Pro Theme by Binaryify](#onedark-pro-by-binaryify)
+    - [One Dark Pro Theme by Binaryify](#onedark-pro-by-binaryify)
     - [Monokai Pro by monokai (commercial)](#monokai-pro-by-monokai-commercial)
     - [Night Owl by Sarah Drasner](#night-owl-by-sarah-drasner)
     - [Plastic by Will Stone](#plastic-by-will-stone)
@@ -1322,9 +1322,8 @@ A popular free Monokai theme for Visual Studio Code, blending Monokai with Atom'
 
 Atom's iconic One Dark theme for Visual Studio Code.
 
-<a href="https://marketplace.visualstudio.com/items?itemName=zhuangtongfa.Material-theme"
+<a href="https://marketplace.visualstudio.com/items?itemName=zhuangtongfa.Material-theme">
   <img src="https://images.vscodethemes.com/zhuangtongfa.Material-theme/one-dark-pro-js-preview-EJT2.svg" width="600" />
-
 </a>
 
 
