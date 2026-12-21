@@ -457,6 +457,7 @@ See the difference between these two [here](https://github.com/michaelgmcd/vscod
 
 ### TypeScript
 
+- [Deadwood](https://marketplace.visualstudio.com/items?itemName=k1yr5.deadwood) - Local static analysis for unused imports, unused declarations, and unreachable files in JS/TS projects with a bundled local MCP server.
 - TSLint reached end-of-life in 2019 — use [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) with [typescript-eslint](https://typescript-eslint.io/) to lint TypeScript.
 
 ## [MATLAB](https://marketplace.visualstudio.com/items?itemName=MathWorks.language-matlab)
