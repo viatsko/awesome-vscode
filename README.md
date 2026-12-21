@@ -706,6 +706,10 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 > View git log, file or line History
 
+## [HOWCODE](https://marketplace.visualstudio.com/items?itemName=k1yr5.howcode)
+
+> Local-first Git archeology, deletion impact analysis, dead code detection, TODO blame, complexity radar, and circular dependency checks across languages.
+
 ## [Git Project Manager](https://marketplace.visualstudio.com/items?itemName=felipecaputo.git-project-manager)
 
 > Automatically indexes your git projects and lets you easily toggle between them
