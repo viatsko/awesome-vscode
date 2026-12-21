@@ -681,6 +681,10 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 
 > Show language diagnostics inline (errors/warnings/...).
 
+## [MCPXray](https://marketplace.visualstudio.com/items?itemName=k1yr5.mcpxray)
+
+> Local-first MCP context-window token profiler, secret leak auditor, switchboard profiles, and redacted SVG budget cards for VS Code, Cursor, Claude Code, and Windsurf.
+
 ![error lens demo gif](https://user-images.githubusercontent.com/9638156/71784742-de421b00-3007-11ea-8862-8c6ea2836202.gif)
 
 ## [Toggle](https://marketplace.visualstudio.com/items?itemName=rebornix.toggle)
