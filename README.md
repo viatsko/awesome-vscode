@@ -111,6 +111,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Find-Jump](#find-jump)
   - [Kanban](#kanban)
   - [Live Server](#live-server)
+  - [MenuMenu Bridge](#menumenu-bridge)
   - [Clipboard Manager](#clipboard-manager)
   - [ngrok for VSCode](#ngrok-for-vscode)
   - [Dotnet Core Test Explorer](#dotnet-core-test-explorer)
@@ -760,6 +761,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > Launch a development local Server with live reload feature for static & dynamic pages.
 
 ![live-server](https://raw.githubusercontent.com/ritwickdey/vscode-live-server/master/images/Screenshot/vscode-live-server-animated-demo.gif)
+
+## [MenuMenu Bridge](https://marketplace.visualstudio.com/items?itemName=menumenu.menumenu-bridge)
+
+> Connects VS Code to the MenuMenu desktop application on Linux, allowing users to discover supported commands by task and arrange frequently used commands in customizable panels. The separate MenuMenu application is required.
+
+![MenuMenu personal panel for VS Code](https://raw.githubusercontent.com/lbarjak/MenuMenu/v0.3.0/assets/screenshots/menumenu-vscode-panel-1000x800.png)
 
 ## [Clipboard Manager](https://marketplace.visualstudio.com/items?itemName=EdgardMessias.clipboard-manager)
 
