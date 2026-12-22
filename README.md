@@ -45,6 +45,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
     - [Calva](#calva)
   - [CSS](#css)
     - [CSS Peek](#css-peek)
+    - [Visualise OKLCH](#visualise-oklch)
   - [Go](#go)
   - [Groovy](#groovy)
   - [Haskell](#haskell)
@@ -388,6 +389,11 @@ Unlike some other editors, VS Code supports IntelliSense, linting, outline out-o
 - [Intellisense for CSS class names](https://marketplace.visualstudio.com/items?itemName=Zignd.html-css-class-completion) - Provides CSS class name completion for the HTML class attribute based on the CSS files in your workspace. Also supports React's className attribute.
 
   ![Intellisense CSS class names](https://i.imgur.com/5crMfTj.gif)
+
+### [Visualise OKLCH](https://marketplace.visualstudio.com/items?itemName=shreyam1008.visualise-oklch)
+> Preview `oklch()` colors inline and change the hue of several CSS variables at once while keeping each color’s lightness, chroma and opacity.
+
+![Visualise OKLCH showing an orchid swatch and its cyan preview in VS Code](https://raw.githubusercontent.com/shreyam1008/visualise-oklch/v3.0.1/images/oklch-picker.png)
 
 ## Go
 
