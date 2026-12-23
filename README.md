@@ -183,6 +183,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [JFrog](#jfrog)
   - [SARIF Explorer](#sarif-explorer)
   - [Document Viewer](#document-viewer)
+  - [MCP Inspector](#mcp-inspector)
 - [Themes](#themes)
   - [UI](#ui)
   - [Syntax](#syntax-1)
@@ -1138,6 +1139,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 ## [Document Viewer](https://marketplace.visualstudio.com/items?itemName=SyncfusionInc.Document-Viewer-VSCode-Extensions)
 
 > View Word, Excel, PDF, Markdown and CSV files directly inside VS Code.
+
+## [MCP Inspector](https://marketplace.visualstudio.com/items?itemName=DhananjaySenday.mcp--inspector)
+
+> Inspect, debug and test MCP (Model Context Protocol) servers and MCP Apps in VS Code — STDIO, Streamable HTTP/SSE, OAuth, mTLS, and VS Code for the Web.
+
+![MCP Inspector preview](https://github.com/Dhananjay-JSR/mcp-inspector/raw/HEAD/site/assets/og.png)
 
 # Themes
 
