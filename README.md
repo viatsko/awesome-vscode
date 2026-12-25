@@ -62,6 +62,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
     - [markdownlint](#markdownlint)
     - [Markdown All in One](#markdown-all-in-one)
     - [Markdown Emoji](#markdown-emoji)
+    - [md2nativedocx](#md2nativedocx)
     - [MEO](#meo)
   - [PHP](#php)
     - [PHP Tools](#php-tools)
@@ -494,6 +495,12 @@ With MATLAB installed:
 > Adds emoji syntax support to VS Code's built-in Markdown preview
 
 ![Markdown Emoji](https://raw.githubusercontent.com/mjbvz/vscode-markdown-emoji/master/docs/example.png)
+
+### [md2nativedocx](https://marketplace.visualstudio.com/items?itemName=md2nativedocx.md2nativedocx)
+
+> Exports Markdown to Word (.docx) with one click, with a live Word preview. Mermaid and PlantUML diagrams become editable Word shapes, SmartArt and charts instead of images.
+
+![md2nativedocx](https://raw.githubusercontent.com/nicolasbridelance/md2nativedocx/main/docs/showcase/wow.gif)
 
 ### [MEO](https://marketplace.visualstudio.com/items?itemName=vadimmelnicuk.meo)
 
