@@ -75,6 +75,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [POV-Ray](#pov-ray)
   - [Python](#python)
     - [TensorFlow](#tensorflow)
+  - [Rattle](#rattle)
   - [ReasonML](#reasonml)
   - [Ruby](#ruby)
   - [Rust](#rust)
@@ -584,6 +585,12 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 ### TensorFlow
 
 - [TensorFlow Snippets](https://marketplace.visualstudio.com/items?itemName=vahidk.tensorflow-snippets) - This extension includes a set of useful code snippets for developing TensorFlow models in Visual Studio Code.
+
+## Rattle
+
+- [Rattle Guard](https://marketplace.visualstudio.com/items?itemName=krshs90.rattle-guard) - Static checker for Anthropic's Rattle that highlights weak contracts, skipped proofs, and wrong answers a contract would accept, with plain-words hovers and quick fixes.
+
+![Rattle Guard in VS Code](https://raw.githubusercontent.com/Krshs90/rattle-guard/main/assets/vscode.gif)
 
 ## ReasonML
 
