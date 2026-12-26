@@ -167,6 +167,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Dash](#dash)
   - [Edit with Shell Command](#edit-with-shell-command)
   - [Editor Config for VS Code](#editor-config-for-vs-code)
+  - [ExtDiet](#extdiet)
   - [SFTP](#sftp)
   - [Highlight JSX/HTML tags](#highlight-jsxhtml-tags)
   - [Indent Rainbow](#indent-rainbow)
@@ -1052,6 +1053,11 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 ## [Editor Config for VS Code](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
 
 > Editor Config for VS Code
+## [ExtDiet](https://marketplace.visualstudio.com/items?itemName=himanvic.ext-diet)
+
+> Local-first extension bloat and usage profiler built with VS Code's native TreeView API (37 KB, zero Webviews, zero runtime dependencies, zero telemetry). Tracks real long-term usage across sessions, flags startup triggers (`*` vs `onStartupFinished`), checks reverse dependencies before uninstalling, and exports Markdown/JSON reports.
+
+![ExtDiet](https://raw.githubusercontent.com/himanvic/ext-diet/main/assets/overview-preview.png)
 
 ## [SFTP](https://marketplace.visualstudio.com/items?itemName=Natizyskunk.sftp)
 
