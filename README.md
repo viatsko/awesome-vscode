@@ -872,6 +872,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 ![Text Power Tools](https://raw.githubusercontent.com/qcz/vscode-text-power-tools/89a1d9d7be3edfc9bcf112fe427c662655cb60cc/images/filtering.gif)
 
+## [Timebox](https://marketplace.visualstudio.com/items?itemName=prataykarali.timebox-status-bar)
+
+> Live VS Code & Cursor status-bar AI sprint timer with 4-phase pacing, `00:00` hard-stop alerts, and `~/.timebox/state.json` sync for local MCP workflows.
+
+![Timebox demo](https://prataykarali.github.io/timebox/assets/timebox-demo.gif)
+
 ## [Todo Tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree)
 
 > Custom keywords, highlighting, and colors for TODO comments. As well as a sidebar to view all your current tags.
