@@ -130,6 +130,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Remote Development](#remote-development)
   - [REST Client](#rest-client)
   - [Text Power Tools](#text-power-tools)
+  - [Timebox](#timebox)
   - [Todo Tree](#todo-tree)
   - [Toggle Quotes](#toggle-quotes)
   - [Typescript Destructure](#typescript-destructure)
