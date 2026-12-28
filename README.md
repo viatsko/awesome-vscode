@@ -86,6 +86,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [GitHub Repositories](#github-repositories)
   - [GitHub Pull Request Monitor](#github-pull-request-monitor)
 - [Productivity](#productivity)
+  - [AI ToolBelt](#ai-toolbelt)
   - [ARM Template Viewer](#arm-template-viewer)
   - [Azure Cosmos DB](#azure-cosmos-db)
   - [Azure IoT Toolkit](#azure-iot-toolkit)
@@ -628,6 +629,12 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 ![GitHub Pull Request Monitor](https://raw.githubusercontent.com/erichbehrens/pull-request-monitor/master/images/statusBarItems.png)
 
 # Productivity
+
+## [AI ToolBelt](https://marketplace.visualstudio.com/items?itemName=mkloubert.vscode-aitoolbelt)
+
+> Run AI coding agents like Claude Code, opencode and pi in isolated Docker environments and work with them inside VS Code: agents open files, show design mockups for your feedback, report their progress, and share Kanban boards and API workflows with you.
+
+![AI ToolBelt](https://raw.githubusercontent.com/HardCodeVibes/vscode-aitoolbelt/main/media/demos/overview.gif)
 
 ## [ARM Template Viewer](https://marketplace.visualstudio.com/items?itemName=bencoleman.armview)
 
