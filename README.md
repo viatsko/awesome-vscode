@@ -499,6 +499,10 @@ With MATLAB installed:
 
 > A markdown editor with a single-tab live/source toggle for distraction-free writing.
 
+### [SnapApp Markup](https://marketplace.visualstudio.com/items?itemName=snapapp.snapapp-markup)
+
+> Offline screenshot annotation and irreversible solid-black PII redaction directly inside VS Code for README, `/docs`, and PR screenshots.
+
 ## PHP
 
 ### [PHP Tools](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.phptools-vscode)
