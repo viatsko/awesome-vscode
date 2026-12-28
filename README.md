@@ -1075,6 +1075,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 ![iTerm2 Theme Sync](https://raw.githubusercontent.com/tusaeff/vscode-iterm2-theme-sync/master/screencast.gif)
 
+## [LocalAPI](https://marketplace.visualstudio.com/items?itemName=fancool.localapi)
+
+> Zero-login, local-first GUI REST/GraphQL API client: pre-request and test scripts (pm.*), Postman import, and a Collection Runner. No account or cloud sync required.
+
+![LocalAPI request, test assertions and Collection Runner demo](https://ziwei.fancool.top/localapi-assets/localapi-demo.gif)
+
 ## [Password Generator](https://marketplace.visualstudio.com/items?itemName=ftonato.password-generator)
 
 > Create a secure password using our generator tool. Help prevent a security threat by getting a strong password today.
