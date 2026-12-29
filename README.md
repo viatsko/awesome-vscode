@@ -59,6 +59,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
     - [TypeScript](#typescript)
   - [MATLAB](#matlab)
   - [Markdown](#markdown)
+    - [Chat2Office](#chat2office)
     - [markdownlint](#markdownlint)
     - [Markdown All in One](#markdown-all-in-one)
     - [Markdown Emoji](#markdown-emoji)
@@ -486,6 +487,12 @@ With MATLAB installed:
 ![MATLAB Installed](https://raw.githubusercontent.com/mathworks/MATLAB-extension-for-vscode/main/public/AdvancedFeatures.gif)
 
 ## Markdown
+
+### [Chat2Office](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.chat2office-docx)
+
+> Export Markdown and LaTeX math straight to editable Word (`.docx`) with native OMML equations locally — no Pandoc required.
+
+![Chat2Office](./screenshots/chat2office.png)
 
 ### [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint)
 
