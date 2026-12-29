@@ -846,7 +846,7 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 > Easily switch between projects.
 
-![Switch between projects screenshot](https://raw.githubusercontent.com/alefragnani/vscode-project-manager/master/images/vscode-project-manager-side-bar.png)
+![Switch between projects screenshot](./screenshots/project-manager.png)
 
 ## [Project Dashboard](https://marketplace.visualstudio.com/items?itemName=kruemelkatze.vscode-dashboard)
 
@@ -1345,7 +1345,7 @@ Atom's iconic One Dark theme for Visual Studio Code.
 A popular free Monokai theme for Visual Studio Code, blending Monokai with Atom's One Dark.
 
 <a href="https://marketplace.visualstudio.com/items?itemName=azemoh.one-monokai">
-  <img src="https://raw.githubusercontent.com/azemoh/vscode-one-monokai/master/screenshot-v0.2.0.png" width="600" />
+  <img src="./themes/screenshots/azemoh.one-monokai.png" width="600" />
 </a>
 
 ### [Monokai Pro by monokai (commercial)](https://vscodethemes.com/e/monokai.theme-monokai-pro-vscode)
