@@ -142,6 +142,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Trunk](#trunk)
   - [Peacock](#peacock)
   - [GitHub Copilot](#github-copilot)
+  - [twinny](#twinny)
 - [Formatting & Beautification](#formatting--beautification)
   - [Better Align](#better-align)
   - [Auto Rename Tag](#auto-rename-tag)
@@ -159,6 +160,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
     - [Seti Icons](#seti-icons)
     - [Material Icon Theme](#material-icon-theme)
 - [Uncategorized](#uncategorized)
+  - [AudioLens](#audiolens)
   - [CodeRoad](#coderoad)
   - [Code Runner](#code-runner)
   - [Code Time](#code-time)
@@ -171,6 +173,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Highlight JSX/HTML tags](#highlight-jsxhtml-tags)
   - [Indent Rainbow](#indent-rainbow)
   - [iTerm2 Theme Sync](#iterm2-theme-sync)
+  - [Mysti](#mysti)
   - [Password Generator](#password-generator)
   - [PlatformIO IDE](#platformio-ide)
   - [Polacode](#polacode)
@@ -206,6 +209,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
     - [Material Theme by Mattia Astorino](#material-theme-by-mattia-astorino)
     - [Mno by u29dc](#mno-by-u29dc)
     - [Omni by Rocketseat](#omni-by-rocketseat)
+    - [One Dark Pro by Binaryify](#one-dark-pro-by-binaryify)
     - [One Monokai by azemoh](#one-monokai-by-azemoh)
     - [Monokai Pro by monokai (commercial)](#monokai-pro-by-monokai-commercial)
     - [Night Owl by Sarah Drasner](#night-owl-by-sarah-drasner)
@@ -358,6 +362,7 @@ Unlike some other editors, VS Code supports IntelliSense, linting, outline out-o
 ## C\#, ASP .NET and .NET Core
 
 - [C#](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp) - C# extension by [Microsoft](https://www.microsoft.com), read [official documentation](https://code.visualstudio.com/docs/languages/csharp) for the details
+- [C# Dev Tools](https://marketplace.visualstudio.com/items?itemName=JakubKozera.csharp-dev-tools) - C# and .NET tools for solution browsing, NuGet packages, testing, and language features.
 - [C# Extensions](https://marketplace.visualstudio.com/items?itemName=jchannon.csharpextensions) - Provides extensions to the IDE that will speed up your development workflow.
 - [MSBuild Project Tools](https://marketplace.visualstudio.com/items?itemName=tintoy.msbuild-project-tools)
 - [VSCode Solution Explorer](https://marketplace.visualstudio.com/items?itemName=fernandoescolar.vscode-solution-explorer)
@@ -928,6 +933,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 > AI pair programmer that suggests whole lines and functions as you type, with an in-editor chat.
 
+## [twinny](https://marketplace.visualstudio.com/items?itemName=rjmacarthy.twinny)
+
+> Local-first AI code completion, chat, inline edit and code review using models you run yourself (Ollama, LM Studio, llama.cpp or any OpenAI-compatible server) or hosted APIs. Free, MIT-licensed, no account and no telemetry.
+
+![twinny](./screenshots/twinny.gif)
+
 # Formatting & Beautification
 
 ## [Better Align](https://marketplace.visualstudio.com/items?itemName=wwm.better-align)
@@ -1008,6 +1019,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 # Uncategorized
 
+## [AudioLens](https://marketplace.visualstudio.com/items?itemName=simzhou.audiolens)
+
+> Inspect audio beside code and dataset manifests with waveforms, spectrograms, per-channel playback, and selection analysis. Supports raw PCM, Kaldi WAV Ark entries, and Remote SSH workspaces.
+
+![AudioLens](./screenshots/audiolens.gif)
+
 ## [CodeRoad](https://marketplace.visualstudio.com/items?itemName=CodeRoad.coderoad)
 
 > Play interactive tutorials in your favorite editor.
@@ -1074,6 +1091,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > Syncs selected VSCode theme with iTerm2 color profile
 
 ![iTerm2 Theme Sync](https://raw.githubusercontent.com/tusaeff/vscode-iterm2-theme-sync/master/screencast.gif)
+
+## [Mysti](https://marketplace.visualstudio.com/items?itemName=DeepMyst.mysti)
+
+> Multi-agent AI coding assistant for working with several coding agents in one VS Code conversation.
+
+![Mysti](./screenshots/mysti.gif)
 
 ## [Password Generator](https://marketplace.visualstudio.com/items?itemName=ftonato.password-generator)
 
@@ -1307,6 +1330,14 @@ A dark theme with vibrant colors by Rocketseat.
 
 <a href="https://marketplace.visualstudio.com/items?itemName=rocketseat.theme-omni">
   <img src="https://storage.googleapis.com/golden-wind/github/omni/omni.png" width="600" />
+</a>
+
+### [One Dark Pro by Binaryify](https://vscodethemes.com/e/zhuangtongfa.Material-theme/one-dark-pro)
+
+Atom's iconic One Dark theme for Visual Studio Code.
+
+<a href="https://vscodethemes.com/e/zhuangtongfa.Material-theme/one-dark-pro">
+  <img src="./themes/screenshots/zhuangtongfa.Material-theme.png" width="600" />
 </a>
 
 ### [One Monokai by azemoh](https://vscodethemes.com/e/azemoh.one-monokai)
