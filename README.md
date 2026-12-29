@@ -24,6 +24,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
 - [Migrating from other editors](#migrating-from-other-editors)
   - [Migrating from Vim](#migrating-from-vim)
   - [Migrating from Atom](#migrating-from-atom)
+  - [Migrating from Emacs](#migrating-from-emacs)
   - [Migrating from Sublime Text](#migrating-from-sublime-text)
   - [Migrating from Visual Studio](#migrating-from-visual-studio)
   - [Migrating from Intellij IDEA](#migrating-from-intellij-idea)
@@ -293,6 +294,12 @@ The VSCode team provides keymaps from popular editors, making the transition to 
 ## [Migrating from Atom](https://marketplace.visualstudio.com/items?itemName=ms-vscode.atom-keybindings)
 
 > Popular Atom key bindings for Visual Studio Code
+
+## [Migrating from Emacs](https://marketplace.visualstudio.com/items?itemName=tootone.org-mode)
+
+> **Org Mode** lets you edit `.org` outlines, promote or demote headings and cycle through TODO states in VS Code.
+
+![Changing a TODO state in Org Mode](https://raw.githubusercontent.com/vscode-org-mode/vscode-org-mode/master/img/screenshots/04_cycle_todo_status.gif)
 
 ## [Migrating from Sublime Text](https://marketplace.visualstudio.com/items?itemName=ms-vscode.sublime-keybindings)
 
@@ -784,11 +791,11 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 ![View and run your .NET Core tests directly in the editor animation](https://raw.githubusercontent.com/formulahendry/vscode-dotnet-test-explorer/master/images/test-explorer.gif)
 
-## [i18n Ally](https://marketplace.visualstudio.com/items?itemName=antfu.i18n-ally)
+## [i18n Ally](https://marketplace.visualstudio.com/items?itemName=Lokalise.i18n-ally)
 
 > 🌍 All in one i18n extension for VSCode
 
-![i18n Ally](https://raw.githubusercontent.com/antfu/i18n-ally/master/screenshots/overview.png)
+![i18n Ally](https://raw.githubusercontent.com/lokalise/i18n-ally/master/screenshots/overview.png)
 
 ## [Instant Markdown](https://marketplace.visualstudio.com/items?itemName=dbankier.vscode-instant-markdown)
 
