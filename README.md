@@ -161,6 +161,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
     - [Material Icon Theme](#material-icon-theme)
 - [Uncategorized](#uncategorized)
   - [AudioLens](#audiolens)
+  - [Claude Code Manager](#claude-code-manager)
   - [CodeRoad](#coderoad)
   - [Code Runner](#code-runner)
   - [Code Time](#code-time)
@@ -1025,6 +1026,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > Inspect audio beside code and dataset manifests with waveforms, spectrograms, per-channel playback, and selection analysis. Supports raw PCM, Kaldi WAV Ark entries, and Remote SSH workspaces.
 
 ![AudioLens](./screenshots/audiolens.gif)
+
+## [Claude Code Manager](https://marketplace.visualstudio.com/items?itemName=vishalguptax.claude-manager)
+
+> Manage Claude Code sessions, MCP servers, skills, slash commands, hooks, agents and accounts from a sidebar. Full-text session search with git-branch-aware resume. 100% local, zero telemetry.
+
+![Claude Code Manager demo](./screenshots/claude-code-manager.gif)
 
 ## [CodeRoad](https://marketplace.visualstudio.com/items?itemName=CodeRoad.coderoad)
 
