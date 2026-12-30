@@ -247,7 +247,7 @@ Language packages extend the editor with syntax highlighting and/or snippets for
 - [Essence](https://marketplace.visualstudio.com/items?itemName=essence.essence-language)
 - [F#](https://marketplace.visualstudio.com/items?itemName=Ionide.Ionide-fsharp)
 - [Flatbuffers](https://marketplace.visualstudio.com/items?itemName=gaborv.flatbuffers)
-- [Modern Fortran](https://marketplace.visualstudio.com/items?itemName=fortran-lang.linter-gfortran)
+- [Fortran (Modern Fortran)](https://marketplace.visualstudio.com/items?itemName=fortran-lang.linter-gfortran)
 - [Hack(HHVM)](https://marketplace.visualstudio.com/items?itemName=pranayagarwal.vscode-hack)
 - [Handlebars](https://marketplace.visualstudio.com/items?itemName=andrejunges.Handlebars)
 - [Hive SQL](https://marketplace.visualstudio.com/items?itemName=josephtbradley.hive-sql)
