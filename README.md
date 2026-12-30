@@ -55,6 +55,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
     - [Framework-specific](#framework-specific)
     - [Facebook Flow](#facebook-flow)
     - [TypeScript](#typescript)
+  - [Kubernetes](#kubernetes)
   - [MATLAB](#matlab)
   - [Markdown](#markdown)
     - [markdownlint](#markdownlint)
@@ -251,6 +252,7 @@ Language packages extend the editor with syntax highlighting and/or snippets for
 - [Essence](https://marketplace.visualstudio.com/items?itemName=essence.essence-language)
 - [F#](https://marketplace.visualstudio.com/items?itemName=Ionide.Ionide-fsharp)
 - [Flatbuffers](https://marketplace.visualstudio.com/items?itemName=gaborv.flatbuffers)
+- [Flutter](https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter)
 - [Fortran (Modern Fortran)](https://marketplace.visualstudio.com/items?itemName=fortran-lang.linter-gfortran)
 - [Hack(HHVM)](https://marketplace.visualstudio.com/items?itemName=pranayagarwal.vscode-hack)
 - [Handlebars](https://marketplace.visualstudio.com/items?itemName=andrejunges.Handlebars)
@@ -437,6 +439,7 @@ See the difference between these two [here](https://github.com/michaelgmcd/vscod
 
 ### Framework-specific
 
+- [Svelte for VS Code](https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode) - Official Svelte language support (syntax highlighting, diagnostics, IntelliSense).
 - [Vue - Official](https://marketplace.visualstudio.com/items?itemName=Vue.volar) - Official Vue language support (Volar). Supersedes Vetur, which is now in maintenance mode.
 
 ### Facebook Flow
@@ -445,7 +448,13 @@ See the difference between these two [here](https://github.com/michaelgmcd/vscod
 
 ### TypeScript
 
+- [Pretty TypeScript Errors](https://marketplace.visualstudio.com/items?itemName=yoavbls.pretty-ts-errors) - Makes TypeScript errors prettier and human-readable.
+
 - TSLint reached end-of-life in 2019 — use [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) with [typescript-eslint](https://typescript-eslint.io/) to lint TypeScript.
+
+## Kubernetes
+
+- [Kubernetes](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools) - Develop, deploy and debug Kubernetes applications, and browse clusters (Microsoft).
 
 ## [MATLAB](https://marketplace.visualstudio.com/items?itemName=MathWorks.language-matlab)
 > This extension provides support for editing MATLAB® code in Visual Studio® Code and includes features such as syntax highlighting, code analysis, navigation support, and more.
@@ -567,8 +576,9 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 
 ## Python
 
-- [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) - Linting, Debugging (multi threaded, web apps), Intellisense, auto-completion, code formatting, snippets, unit testing, and more.
+- [Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter) - Jupyter notebook support, interactive programming and computing (Microsoft).
 - [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance) - Microsoft's fast, feature-rich language server for Python (type checking, IntelliSense, auto-imports).
+- [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) - Linting, Debugging (multi threaded, web apps), Intellisense, auto-completion, code formatting, snippets, unit testing, and more.
 - [Ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) - An extremely fast Python linter and formatter by Astral.
 
 ### TensorFlow
