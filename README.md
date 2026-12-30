@@ -50,19 +50,19 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Groovy](#groovy)
   - [Haskell](#haskell)
   - [HLSL](#hlsl)
-  - [Shell](#shell)
   - [Java](#java)
   - [JavaScript](#javascript)
     - [Linters](#linters)
     - [Framework-specific](#framework-specific)
-    - [Debugger for Chrome](#debugger-for-chrome)
     - [Facebook Flow](#facebook-flow)
     - [TypeScript](#typescript)
+  - [Kubernetes](#kubernetes)
   - [MATLAB](#matlab)
   - [Markdown](#markdown)
     - [markdownlint](#markdownlint)
     - [Markdown All in One](#markdown-all-in-one)
     - [Markdown Emoji](#markdown-emoji)
+    - [Markdown Preview Enhanced](#markdown-preview-enhanced)
     - [MEO](#meo)
   - [PHP](#php)
     - [PHP Tools](#php-tools)
@@ -74,79 +74,81 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
     - [Other extensions](#other-extensions)
     - [Read more](#read-more)
   - [POV-Ray](#pov-ray)
+  - [PowerShell](#powershell)
   - [Python](#python)
     - [TensorFlow](#tensorflow)
+  - [R](#r)
   - [ReasonML](#reasonml)
   - [Ruby](#ruby)
   - [Rust](#rust)
+  - [Shell](#shell)
   - [Terraform](#terraform)
 - [GitHub](#github)
-  - [GitHub Pull Requests and Issues](#github-pull-requests-and-issues)
   - [GistPad](#gistpad)
   - [GitHub Actions](#github-actions)
-  - [GitHub Repositories](#github-repositories)
   - [GitHub Pull Request Monitor](#github-pull-request-monitor)
+  - [GitHub Pull Requests and Issues](#github-pull-requests-and-issues)
+  - [GitHub Repositories](#github-repositories)
 - [Productivity](#productivity)
-  - [ARM Template Viewer](#arm-template-viewer)
   - [Azure Cosmos DB](#azure-cosmos-db)
   - [Azure IoT Toolkit](#azure-iot-toolkit)
+  - [Better Comments](#better-comments)
   - [Bookmarks](#bookmarks)
-  - [Microsoft Edge Tools](#microsoft-edge-tools)
-  - [Color Tabs](#color-tabs)
-  - [Create tests](#create-tests)
-  - [Dendron](#dendron)
-  - [Duplicate Action](#duplicate-action)
-  - [Error Lens](#error-lens)
-  - [Toggle](#toggle)
-  - [ES7 React/Redux/GraphQL/React-Native snippets](#es7-reactreduxgraphqlreact-native-snippets)
-    - [Gi](#gi)
-  - [Git History](#git-history)
-  - [Git Project Manager](#git-project-manager)
-  - [GitLink](#gitlink)
-  - [GitLens](#gitlens)
-  - [GitLab Workflow](#gitlab-workflow)
-      - [Gradle Tasks](#gradle-tasks)
-  - [Icon Fonts](#icon-fonts)
-  - [Import Cost](#import-cost)
-  - [Jira and Bitbucket](#jira-and-bitbucket)
-  - [Find-Jump](#find-jump)
-  - [Kanban](#kanban)
-  - [Live Server](#live-server)
   - [Clipboard Manager](#clipboard-manager)
-  - [ngrok for VSCode](#ngrok-for-vscode)
-  - [Dotnet Core Test Explorer](#dotnet-core-test-explorer)
+  - [Color Tabs](#color-tabs)
+  - [Dendron](#dendron)
+  - [DevDb](#devdb)
+  - [Duplicate Action](#duplicate-action)
+  - [ES JS Snippets](#es-js-snippets)
+  - [Git History](#git-history)
+  - [GitHub Copilot](#github-copilot)
+  - [gitignore](#gitignore)
+  - [GitLab Workflow](#gitlab-workflow)
+  - [GitLens](#gitlens)
+  - [GitLink](#gitlink)
+  - [Git Project Manager](#git-project-manager)
+  - [Gradle Tasks](#gradle-tasks)
+  - [Hex Editor](#hex-editor)
+  - [httpYac](#httpyac)
   - [i18n Ally](#i18n-ally)
+  - [Import Cost](#import-cost)
   - [Instant Markdown](#instant-markdown)
+  - [Jira and Bitbucket](#jira-and-bitbucket)
+  - [Kanban](#kanban)
+  - [Keploy](#keploy)
+  - [Live Server](#live-server)
+  - [Microsoft Edge Tools](#microsoft-edge-tools)
+  - [MongoDB for VS Code](#mongodb-for-vs-code)
+  - [ngrok for VSCode](#ngrok-for-vscode)
   - [npm Intellisense](#npm-intellisense)
   - [Parameter Hints](#parameter-hints)
   - [Partial Diff](#partial-diff)
-    - [Paste JSON as Code](#paste-json-as-code)
+  - [Paste JSON as Code](#paste-json-as-code)
   - [Path Autocomplete](#path-autocomplete)
   - [Path IntelliSense](#path-intellisense)
-  - [Power Tools](#power-tools)
-  - [PrintCode](#printcode)
-  - [Project Manager](#project-manager)
+  - [Peacock](#peacock)
+  - [Print](#print)
   - [Project Dashboard](#project-dashboard)
+  - [Project Manager](#project-manager)
   - [Rainbow CSV](#rainbow-csv)
   - [Remote Development](#remote-development)
   - [REST Client](#rest-client)
+  - [SemanticDiff](#semanticdiff)
+  - [SonarQube for IDE](#sonarqube-for-ide)
   - [Text Power Tools](#text-power-tools)
+  - [Timing](#timing)
   - [Todo Tree](#todo-tree)
+  - [Toggle](#toggle)
   - [Toggle Quotes](#toggle-quotes)
+  - [Trunk](#trunk)
+  - [twinny](#twinny)
   - [Typescript Destructure](#typescript-destructure)
   - [WakaTime](#wakatime)
-  - [Timing](#timing)
-  - [httpYac](#httpyac)
-  - [DevDb](#devdb)
-  - [Keploy](#keploy)
-  - [SemanticDiff](#semanticdiff)
-  - [Trunk](#trunk)
-  - [Peacock](#peacock)
-  - [GitHub Copilot](#github-copilot)
-  - [twinny](#twinny)
+- [Pair programming](#pair-programming)
+  - [Live Share](#live-share)
 - [Formatting & Beautification](#formatting--beautification)
-  - [Better Align](#better-align)
   - [Auto Rename Tag](#auto-rename-tag)
+  - [Better Align](#better-align)
   - [html2pug](#html2pug)
   - [Paste and Indent](#paste-and-indent)
   - [Sort Lines](#sort-lines)
@@ -157,47 +159,43 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Vscode Google Translate](#vscode-google-translate)
   - [Explorer Icons](#explorer-icons)
     - [City Lights Icons](#city-lights-icons)
-    - [VSCode Icons](#vscode-icons)
-    - [Seti Icons](#seti-icons)
     - [Material Icon Theme](#material-icon-theme)
+    - [VSCode Icons](#vscode-icons)
 - [Uncategorized](#uncategorized)
   - [AudioLens](#audiolens)
+  - [carbon-now-sh](#carbon-now-sh)
   - [Claude Code Manager](#claude-code-manager)
   - [CodeRoad](#coderoad)
   - [Code Runner](#code-runner)
   - [Code Time](#code-time)
   - [Color Highlight](#color-highlight)
-  - [Output Colorizer](#output-colorizer)
   - [Dash](#dash)
-  - [Edit with Shell Command](#edit-with-shell-command)
+  - [Document Viewer](#document-viewer)
   - [Editor Config for VS Code](#editor-config-for-vs-code)
-  - [SFTP](#sftp)
-  - [Highlight JSX/HTML tags](#highlight-jsxhtml-tags)
+  - [Edit with Shell Command](#edit-with-shell-command)
   - [Indent Rainbow](#indent-rainbow)
+  - [Interface generator](#interface-generator)
   - [iTerm2 Theme Sync](#iterm2-theme-sync)
+  - [JFrog](#jfrog)
   - [Mysti](#mysti)
+  - [Output Colorizer](#output-colorizer)
   - [Password Generator](#password-generator)
   - [PlatformIO IDE](#platformio-ide)
   - [Polacode](#polacode)
-  - [carbon-now-sh](#carbon-now-sh)
   - [Quokka](#quokka)
   - [Runner](#runner)
+  - [SARIF Explorer](#sarif-explorer)
+  - [SFTP](#sftp)
   - [SVG](#svg)
   - [Text Marker (Highlighter)](#text-marker-highlighter)
-  - [Interface generator](#interface-generator)
-  - [JFrog](#jfrog)
-  - [SARIF Explorer](#sarif-explorer)
-  - [Document Viewer](#document-viewer)
 - [Themes](#themes)
-  - [UI](#ui)
   - [Syntax](#syntax-1)
     - [2077 theme by Endormi](#2077-theme-by-endormi)
     - [An Old Hope Theme by Dustin Sanders](#an-old-hope-theme-by-dustin-sanders)
     - [Ariake Dark by wart](#ariake-dark-by-wart)
-    - [Atom One Dark Theme by Mahmoud Ali](#atom-one-dark-theme-by-mahmoud-ali)
     - [Atomize by emroussel](#atomize-by-emroussel)
+    - [Atom One Dark Theme by Mahmoud Ali](#atom-one-dark-theme-by-mahmoud-ali)
     - [Ayu by teabyii](#ayu-by-teabyii)
-    - [Borealis Theme by Alexander Eckert](#borealis-theme-by-alexander-eckert)
     - [Captain Sweetheart by ultradracula](#captain-sweetheart-by-ultradracula)
     - [City Lights by Yummygum](#city-lights-by-yummygum)
     - [Cobalt2 Theme Official by Wes Bos](#cobalt2-theme-official-by-wes-bos)
@@ -208,20 +206,19 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
     - [GitHub Theme by Thomas Pink](#github-theme-by-thomas-pink)
     - [Jellybeans Theme by Dimitar Nonov](#jellybeans-theme-by-dimitar-nonov)
     - [Material Palenight Theme by whizkydee](#material-palenight-theme-by-whizkydee)
-    - [Material Theme by Mattia Astorino](#material-theme-by-mattia-astorino)
-    - [Mno by u29dc](#mno-by-u29dc)
+    - [Monokai Pro by monokai (commercial)](#monokai-pro-by-monokai-commercial)
+    - [Night Owl by Sarah Drasner](#night-owl-by-sarah-drasner)
+    - [Niketa Theme by Dejan Toteff](#niketa-theme-by-dejan-toteff)
+    - [Nord by arcticicestudio](#nord-by-arcticicestudio)
     - [Omni by Rocketseat](#omni-by-rocketseat)
     - [One Dark Pro by Binaryify](#one-dark-pro-by-binaryify)
     - [One Monokai by azemoh](#one-monokai-by-azemoh)
-    - [Monokai Pro by monokai (commercial)](#monokai-pro-by-monokai-commercial)
-    - [Night Owl by Sarah Drasner](#night-owl-by-sarah-drasner)
     - [Plastic by Will Stone](#plastic-by-will-stone)
-    - [Nord by arcticicestudio](#nord-by-arcticicestudio)
     - [Rainglow by Dayle Rees](#rainglow-by-dayle-rees)
     - [Relaxed Theme by Michael Kühnel](#relaxed-theme-by-michael-kühnel)
     - [Shades of Purple by Ahmad Awais](#shades-of-purple-by-ahmad-awais)
     - [Slime Theme by smlombardi](#slime-theme-by-smlombardi)
-    - [Niketa Theme by Dejan Toteff](#niketa-theme-by-dejan-toteff)
+    - [Vira Theme by Vira](#vira-theme-by-vira)
 - [People to Follow](#people-to-follow)
 - [Resources for extension developers](#resources-for-extension-developers)
   - [Documentation](#documentation)
@@ -249,25 +246,26 @@ Language packages extend the editor with syntax highlighting and/or snippets for
 - [Blink (Nuke Tools)](https://marketplace.visualstudio.com/items?itemName=virgilsisoe.nuke-tools)
 - [Bolt](https://marketplace.visualstudio.com/items?itemName=smkamranqadri.vscode-bolt-language)
 - [Bond](https://marketplace.visualstudio.com/items?itemName=yiwwan.vscode-bond)
-- [CMake](https://marketplace.visualstudio.com/items?itemName=twxs.cmake)
+- [CMake Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools)
+- [Container Tools](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-containers)
 - [Dart](https://marketplace.visualstudio.com/items?itemName=Dart-Code.dart-code)
-- [Dockerfile](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
 - [EJS](https://marketplace.visualstudio.com/items?itemName=QassimFarid.ejs-language-support)
-- [Elixir](https://marketplace.visualstudio.com/items?itemName=mjmcloug.vscode-elixir)
-- [Elm](https://marketplace.visualstudio.com/items?itemName=sbrink.elm)
+- [Elixir (ElixirLS)](https://marketplace.visualstudio.com/items?itemName=JakeBecker.elixir-ls)
+- [Elm](https://marketplace.visualstudio.com/items?itemName=Elmtooling.elm-ls-vscode)
 - [Erlang](https://marketplace.visualstudio.com/items?itemName=pgourlain.erlang)
+- [Essence](https://marketplace.visualstudio.com/items?itemName=essence.essence-language)
 - [F#](https://marketplace.visualstudio.com/items?itemName=Ionide.Ionide-fsharp)
 - [Flatbuffers](https://marketplace.visualstudio.com/items?itemName=gaborv.flatbuffers)
-- [Fortran](https://marketplace.visualstudio.com/items?itemName=Gimly81.fortran)
+- [Flutter](https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter)
+- [Fortran (Modern Fortran)](https://marketplace.visualstudio.com/items?itemName=fortran-lang.linter-gfortran)
 - [Hack(HHVM)](https://marketplace.visualstudio.com/items?itemName=pranayagarwal.vscode-hack)
 - [Handlebars](https://marketplace.visualstudio.com/items?itemName=andrejunges.Handlebars)
 - [Hive SQL](https://marketplace.visualstudio.com/items?itemName=josephtbradley.hive-sql)
 - [Julia](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia)
-- [KL](https://marketplace.visualstudio.com/items?itemName=melmass.kl)
-- [Kotlin](https://marketplace.visualstudio.com/items?itemName=mathiasfrohlich.Kotlin)
-- [LaTeX](https://marketplace.visualstudio.com/items?itemName=torn4dom4n.latex-support)
-- [MATLAB](https://marketplace.visualstudio.com/items?itemName=MathWorks.language-matlab)
+- [Kotlin](https://marketplace.visualstudio.com/items?itemName=fwcd.kotlin)
+- [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop)
 - [Mason](https://marketplace.visualstudio.com/items?itemName=viatsko.html-mason)
+- [MATLAB](https://marketplace.visualstudio.com/items?itemName=MathWorks.language-matlab)
 - [openHAB](https://marketplace.visualstudio.com/items?itemName=openhab.openhab)
 - [Parser 3](https://marketplace.visualstudio.com/items?itemName=viatsko.parser3)
 - [Pascal](https://marketplace.visualstudio.com/items?itemName=alefragnani.pascal), or [OmniPascal](https://marketplace.visualstudio.com/items?itemName=Wosi.omnipascal) (only for Windows)
@@ -280,7 +278,8 @@ Language packages extend the editor with syntax highlighting and/or snippets for
 - [Stylus](https://marketplace.visualstudio.com/items?itemName=sysoev.language-stylus)
 - [Swift](https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode)
 - [VEX](https://marketplace.visualstudio.com/items?itemName=melmass.vex)
-- [Wenyan](https://github.com/antfu/wenyan-lang-vscode)
+- [Wenyan](https://marketplace.visualstudio.com/items?itemName=antfu.wenyan-lang)
+- [YAML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml)
 - [Zephir](https://marketplace.visualstudio.com/items?itemName=zephir-lang.zephir)
 
 # Migrating from other editors
@@ -299,7 +298,7 @@ The VSCode team provides keymaps from popular editors, making the transition to 
 
 > **Org Mode** lets you edit `.org` outlines, promote or demote headings and cycle through TODO states in VS Code.
 
-![Changing a TODO state in Org Mode](https://raw.githubusercontent.com/vscode-org-mode/vscode-org-mode/master/img/screenshots/04_cycle_todo_status.gif)
+[Demo: changing a TODO state in Org Mode](https://raw.githubusercontent.com/vscode-org-mode/vscode-org-mode/master/img/screenshots/04_cycle_todo_status.gif)
 
 ## [Migrating from Sublime Text](https://marketplace.visualstudio.com/items?itemName=ms-vscode.sublime-keybindings)
 
@@ -351,18 +350,18 @@ Unlike some other editors, VS Code supports IntelliSense, linting, outline out-o
 ### [Bash Debug](https://marketplace.visualstudio.com/items?itemName=rogalmic.bash-debug)
 > A debugger extension for Bash scripts based on `bashdb`
 
-![Bash Debug](https://user-images.githubusercontent.com/10897048/47375120-1a9a9b80-d722-11e8-819d-a0090540b2ba.gif)
+![Bash Debug](screenshots/bash-debug.gif)
 
 ### [Shellman](https://marketplace.visualstudio.com/items?itemName=Remisa.shellman)
 > Bash script snippets extension
 
-![Shellman](https://raw.githubusercontent.com/yousefvand/shellman/master/images/banner.gif)
+![Shellman](screenshots/shellman.gif)
 
 ## C++
 
 - [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) - C/C++ IntelliSense, debugging and code browsing by [Microsoft](https://www.microsoft.com); see the [official docs](https://code.visualstudio.com/docs/languages/cpp)
 - [Clangd](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd) - Provides C/C++ language IDE features for VS Code using clangd: code completion, compile errors and warnings, go-to-definition and cross references, include management, code formatting, simple refactorings.
-- [gnu-global-tags](https://marketplace.visualstudio.com/items?itemName=austin.code-gnu-global) - Provide Intellisense for C/C++ with the help of the GNU Global tool.
+- [CodeLLDB](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb) - Native debugger based on LLDB for C++, Rust and other compiled languages.
 
 #### More
 
@@ -372,36 +371,35 @@ Unlike some other editors, VS Code supports IntelliSense, linting, outline out-o
 
 - [C#](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp) - C# extension by [Microsoft](https://www.microsoft.com), read [official documentation](https://code.visualstudio.com/docs/languages/csharp) for the details
 - [C# Dev Tools](https://marketplace.visualstudio.com/items?itemName=JakubKozera.csharp-dev-tools) - C# and .NET tools for solution browsing, NuGet packages, testing, and language features.
-- [C# Extensions](https://marketplace.visualstudio.com/items?itemName=jchannon.csharpextensions) - Provides extensions to the IDE that will speed up your development workflow.
 - [MSBuild Project Tools](https://marketplace.visualstudio.com/items?itemName=tintoy.msbuild-project-tools)
 - [VSCode Solution Explorer](https://marketplace.visualstudio.com/items?itemName=fernandoescolar.vscode-solution-explorer)
 - [.NET Core Test Explorer](https://marketplace.visualstudio.com/items?itemName=formulahendry.dotnet-test-explorer)
 
-![.NET Core Test Explorer](https://raw.githubusercontent.com/formulahendry/vscode-dotnet-test-explorer/master/images/test-explorer-065.gif)
+![.NET Core Test Explorer](screenshots/net-core-test-explorer.gif)
 
 ## Clojure
 
 ### [Calva](https://marketplace.visualstudio.com/items?itemName=betterthantomorrow.calva)
 > Integrated REPL, linting, inline eval, test runner, and more. Powered by Cider & nRepl.
 
-![Calva](https://raw.githubusercontent.com/BetterThanTomorrow/calva/master/assets/howto/top-level-comment-eval.gif)
+![Calva](screenshots/calva.gif)
 
 ## CSS
 
 ### [CSS Peek](https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek)
 > Peek or Jump to a CSS definition directly from HTML, just like in Brackets!
 
-![CSS Peek](https://raw.githubusercontent.com/pranaygp/vscode-css-peek/master/readme/symbolProvider.gif)
+![CSS Peek](screenshots/css-peek.gif)
 
 - [stylelint](https://marketplace.visualstudio.com/items?itemName=stylelint.vscode-stylelint) - Lint CSS/SCSS.
 - [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss) - Autocomplete, linting and hover previews for Tailwind CSS.
 - [Autoprefixer](https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-autoprefixer)
   Parse CSS,SCSS, LESS and add vendor prefixes automatically.
-  ![Autoprefixer](https://cloud.githubusercontent.com/assets/7034281/16823311/da82a3c6-496b-11e6-8d95-0bebbf0b9607.gif)
+  ![Autoprefixer](screenshots/autoprefixer.gif)
 
 - [Intellisense for CSS class names](https://marketplace.visualstudio.com/items?itemName=Zignd.html-css-class-completion) - Provides CSS class name completion for the HTML class attribute based on the CSS files in your workspace. Also supports React's className attribute.
 
-  ![Intellisense CSS class names](https://i.imgur.com/5crMfTj.gif)
+  ![Intellisense CSS class names](screenshots/intellisense-css-class-names.gif)
 
 ## Go
 
@@ -411,7 +409,7 @@ Unlike some other editors, VS Code supports IntelliSense, linting, outline out-o
 
 - [VsCode Groovy Lint](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-groovy-lint) - Groovy lint, format, prettify and auto-fix
 
-![VsCode Groovy Lint](https://raw.githubusercontent.com/nvuillam/vscode-groovy-lint/master/images/vscode-anim.gif)
+![VsCode Groovy Lint](screenshots/vscode-groovy-lint.gif)
 
 ## Haskell
 
@@ -420,11 +418,7 @@ Unlike some other editors, VS Code supports IntelliSense, linting, outline out-o
 ## HLSL
 
 - [HLSL Tools](https://marketplace.visualstudio.com/items?itemName=TimGJones.hlsltools) - provides rich language support for editing HLSL files in VS Code
-  ![Example of statement completion using HLSL Tools for VS Code](https://raw.githubusercontent.com/tgjones/HlslTools/master/src/ShaderTools.VSCode/art/statement-completion.gif)
-
-## Shell
-
-- [autocomplate-shell](https://marketplace.visualstudio.com/items?itemName=truman.autocomplate-shell)
+  ![Example of statement completion using HLSL Tools for VS Code](screenshots/example-of-statement-completion-using-hlsl-tools-for-vs-code.gif)
 
 ## Java
 
@@ -433,18 +427,19 @@ Unlike some other editors, VS Code supports IntelliSense, linting, outline out-o
 - [Maven for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-maven)
 
 - [Lombok](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-lombok)
+- [Spring Boot Tools](https://marketplace.visualstudio.com/items?itemName=vmware.vscode-spring-boot) - Spring Boot application development support (VMware).
 
 ## JavaScript
 
 - [TS/JS postfix completion](https://marketplace.visualstudio.com/items?itemName=ipatalas.vscode-postfix-ts)
 
-![TS/JS postfix completion demo](https://raw.githubusercontent.com/ipatalas/vscode-postfix-ts/master/images/demo-multiline.gif)
+![TS/JS postfix completion demo](screenshots/ts-js-postfix-completion-demo.gif)
 
 - [Babel JavaScript](https://marketplace.visualstudio.com/items?itemName=mgmcdermott.vscode-language-babel)
-- [Visual Studio IntelliCode](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode) - This extension provides AI-assisted development features including autocomplete and other insights based on understanding your code context.
-![Visual Studio IntelliCode](https://docs.microsoft.com/en-us/visualstudio/intellicode/media/python-intellicode.gif)
 
 See the difference between these two [here](https://github.com/michaelgmcd/vscode-language-babel/issues/1)
+
+- [Playwright Test for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright) - Run, debug and record Playwright end-to-end tests (Microsoft).
 
 ### Linters
 
@@ -458,20 +453,22 @@ See the difference between these two [here](https://github.com/michaelgmcd/vscod
 
 ### Framework-specific
 
+- [Svelte for VS Code](https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode) - Official Svelte language support (syntax highlighting, diagnostics, IntelliSense).
 - [Vue - Official](https://marketplace.visualstudio.com/items?itemName=Vue.volar) - Official Vue language support (Volar). Supersedes Vetur, which is now in maintenance mode.
-
-### [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)
-
-> ⚠️ Deprecated — debugging JavaScript in Chrome/Edge is now built into VS Code via the bundled **JavaScript Debugger**, so this extension is no longer needed.
 
 ### Facebook Flow
 
 - [Flow Language Support](https://marketplace.visualstudio.com/items?itemName=flowtype.flow-for-vscode) - provides all the functionality you would expect — linting, intellisense, type tooltips and click-to-definition
-- [vscode-flow-ide](https://marketplace.visualstudio.com/items?itemName=gcazaciuc.vscode-flow-ide) - an alternative Flowtype extension for Visual Studio Code
 
 ### TypeScript
 
+- [Pretty TypeScript Errors](https://marketplace.visualstudio.com/items?itemName=yoavbls.pretty-ts-errors) - Makes TypeScript errors prettier and human-readable.
+
 - TSLint reached end-of-life in 2019 — use [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) with [typescript-eslint](https://typescript-eslint.io/) to lint TypeScript.
+
+## Kubernetes
+
+- [Kubernetes](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools) - Develop, deploy and debug Kubernetes applications, and browse clusters (Microsoft).
 
 ## [MATLAB](https://marketplace.visualstudio.com/items?itemName=MathWorks.language-matlab)
 > This extension provides support for editing MATLAB® code in Visual Studio® Code and includes features such as syntax highlighting, code analysis, navigation support, and more.
@@ -482,7 +479,7 @@ Without MATLAB installed:
    - Commenting
    - Code folding
 
-![Without MATLAB Installed](https://raw.githubusercontent.com/mathworks/MATLAB-extension-for-vscode/main/public/BasicFeatures.gif)
+![Without MATLAB Installed](screenshots/without-matlab-installed.gif)
 
 With MATLAB installed:
    - Automatic code completion
@@ -490,7 +487,7 @@ With MATLAB installed:
    - Code navigation
    - Code analysis, such as continuous code checking and automatic fixes
 
-![MATLAB Installed](https://raw.githubusercontent.com/mathworks/MATLAB-extension-for-vscode/main/public/AdvancedFeatures.gif)
+![MATLAB Installed](screenshots/matlab-installed.gif)
 
 ## Markdown
 
@@ -502,12 +499,16 @@ With MATLAB installed:
 
 > All-in-one markdown plugin (keyboard shortcuts, table of contents, auto preview, list editing and more)
 
-![Markdown All in One](https://user-images.githubusercontent.com/10897048/47027336-d8a9ac80-d199-11e8-9836-b8dbc4a97d1a.gif)
+![Markdown All in One](screenshots/markdown-all-in-one.gif)
 
 ### [Markdown Emoji](https://marketplace.visualstudio.com/items?itemName=bierner.markdown-emoji)
 > Adds emoji syntax support to VS Code's built-in Markdown preview
 
-![Markdown Emoji](https://raw.githubusercontent.com/mjbvz/vscode-markdown-emoji/master/docs/example.png)
+![Markdown Emoji](screenshots/markdown-emoji.png)
+
+### [Markdown Preview Enhanced](https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced)
+
+> Markdown Preview Enhanced is an extension that provides you with many useful functionalities such as automatic scroll sync, math typesetting, mermaid, PlantUML, pandoc, PDF export, code chunk, presentation writer, etc. A lot of its ideas are inspired by Markdown Preview Plus and RStudio Markdown.
 
 ### [MEO](https://marketplace.visualstudio.com/items?itemName=vadimmelnicuk.meo)
 
@@ -519,7 +520,7 @@ With MATLAB installed:
 
 > Rich language support for the PHP language: linting, debugging, intellisense, auto-completion, code formatting, refactoring, unit testing, profiling, and more.
 
-![PHP Tools Intellisense demo screenshot](https://raw.githubusercontent.com/DEVSENSE/phptools-docs/master/docs/vscode/imgs/completion-tooltip.gif)
+![PHP Tools Intellisense demo screenshot](screenshots/php-tools-intellisense-demo-screenshot.gif)
 
 ### IntelliSense
 
@@ -530,19 +531,15 @@ With MATLAB installed:
 - [Laravel 5 Snippets](https://marketplace.visualstudio.com/items?itemName=onecentlin.laravel5-snippets) - Laravel 5 snippets for Visual Studio Code
 - [Laravel Blade Snippets](https://marketplace.visualstudio.com/items?itemName=onecentlin.laravel-blade) - Laravel blade snippets and syntax highlight support
 
-![Laravel blade snippets and syntax highlight support animation](https://raw.githubusercontent.com/onecentlin/laravel-blade-snippets-vscode/master/images/screenshot.gif)
-
-- [Laravel Model Snippets](https://marketplace.visualstudio.com/items?itemName=ahinkle.laravel-model-snippets) - Quickly get models up and running with Laravel Model Snippets.
-
-![Laravel Model Snippets animation](https://raw.githubusercontent.com/ahinkle/vscode-laravel-model-snippets/master/images/example.gif)
+![Laravel blade snippets and syntax highlight support animation](screenshots/laravel-blade-snippets-and-syntax-highlight-support-animation.gif)
 
 - [Laravel Artisan](https://marketplace.visualstudio.com/items?itemName=ryannaddy.laravel-artisan) - Laravel Artisan commands within Visual Studio Code
 
-![Laravel Artisan commands within Visual Studio Code animation](https://raw.githubusercontent.com/TheColorRed/vscode-laravel-artisan/master/images/screens/make-controller.gif)
+![Laravel Artisan commands within Visual Studio Code animation](screenshots/laravel-artisan-commands-within-visual-studio-code-animation.gif)
 
 - [DotENV](https://marketplace.visualstudio.com/items?itemName=mikestead.dotenv) - Support for dotenv file syntax
 
-![Support for dotenv file syntax screenshot](https://raw.githubusercontent.com/mikestead/vscode-dotenv/master/images/screenshot.png)
+![Support for dotenv file syntax screenshot](screenshots/support-for-dotenv-file-syntax-screenshot.png)
 
 - [Laravel Pint](https://marketplace.visualstudio.com/items?itemName=open-southeners.laravel-pint) - Run and configure Laravel Pint, the opinionated PHP code-style fixer for Laravel.
 
@@ -565,21 +562,21 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 #### [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
 > Smarty template support with formatting, folding, snippets, syntax highlighting and more.
 
-![Smarty Template Support](https://raw.githubusercontent.com/aswinkumar863/smarty-vscode-support/master/images/preview.gif)
+![Smarty Template Support](screenshots/smarty-template-support.gif)
 
 ### Other extensions
 
+- [Composer](https://marketplace.visualstudio.com/items?itemName=ikappas.composer)
 - [Format HTML in PHP](https://marketplace.visualstudio.com/items?itemName=rifi2k.format-html-in-php) - Formatting for the HTML in PHP files. Runs before the save action so you can still have a PHP formatter.
 
-![Format HTML in PHP](https://raw.githubusercontent.com/RiFi2k/format-html-in-php/master/format-html-in-php.gif)
+![Format HTML in PHP](screenshots/format-html-in-php.gif)
 
-- [Composer](https://marketplace.visualstudio.com/items?itemName=ikappas.composer)
 - [PHP Create Class](https://marketplace.visualstudio.com/items?itemName=jaguadoromero.vscode-php-create-class) - Create PHP classes, interfaces, traits and enums from the context menu.
+- [php cs fixer](https://marketplace.visualstudio.com/items?itemName=junstyle.php-cs-fixer) - PHP CS Fixer extension for VS Code, php formatter, php code beautify tool
 - [PHP Debug](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug) - XDebug extension for Visual Studio Code
 - [PHP DocBlocker](https://marketplace.visualstudio.com/items?itemName=neilbrayfield.php-docblocker)
-- [php cs fixer](https://marketplace.visualstudio.com/items?itemName=junstyle.php-cs-fixer) - PHP CS Fixer extension for VS Code, php formatter, php code beautify tool
-- [phpcs](https://marketplace.visualstudio.com/items?itemName=ikappas.phpcs) - PHP CodeSniffer for Visual Studio Code
 - [phpfmt](https://marketplace.visualstudio.com/items?itemName=kokororin.vscode-phpfmt) - phpfmt for Visual Studio Code
+- [PHP Sniffer & Beautifier](https://marketplace.visualstudio.com/items?itemName=ValeryanM.vscode-phpsab) - PHP_CodeSniffer and PHP CS Beautifier integration, with workspace ruleset detection.
 
 ### Read more
 
@@ -589,15 +586,26 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 
 - [POV-Ray](https://marketplace.visualstudio.com/items?itemName=jmaxwilson.vscode-povray) - Persistence of Vision Ray Tracer (POV-Ray) Extension, includes Syntax Highlighting and Snippets for common POV-Ray scene elements, Render the current scene from within Visual Studio Code
 
-![Animated GIF of POV-Ray in Visual Studio Code](https://raw.githubusercontent.com/jmaxwilson/vscode-povray/master/images/vscode-povray-demo.gif)
+![Animated GIF of POV-Ray in Visual Studio Code](screenshots/animated-gif-of-pov-ray-in-visual-studio-code.gif)
+
+## PowerShell
+
+- [PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell) - Official PowerShell language support, IntelliSense and debugging (Microsoft).
 
 ## Python
 
+- [Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter) - Jupyter notebook support, interactive programming and computing (Microsoft).
+- [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance) - Microsoft's fast, feature-rich language server for Python (type checking, IntelliSense, auto-imports).
 - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) - Linting, Debugging (multi threaded, web apps), Intellisense, auto-completion, code formatting, snippets, unit testing, and more.
+- [Ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) - An extremely fast Python linter and formatter by Astral.
 
 ### TensorFlow
 
 - [TensorFlow Snippets](https://marketplace.visualstudio.com/items?itemName=vahidk.tensorflow-snippets) - This extension includes a set of useful code snippets for developing TensorFlow models in Visual Studio Code.
+
+## R
+
+- [R](https://marketplace.visualstudio.com/items?itemName=REditorSupport.r) - R language support with IntelliSense, debugging, R terminal, plot viewer and more.
 
 ## ReasonML
 
@@ -611,91 +619,287 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 
 - [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer) - Linting, auto-completion, code formatting, snippets and more
 
+## Shell
+
+- [autocomplate-shell](https://marketplace.visualstudio.com/items?itemName=truman.autocomplate-shell)
+
 ## Terraform
 
 - [Terraform](https://marketplace.visualstudio.com/items?itemName=hashicorp.terraform) - Syntax highlighting, linting, formatting, and validation for Hashicorp's Terraform
 
 # GitHub
 
-## [GitHub Pull Requests and Issues](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github)
-
-> Review and manage GitHub pull requests and issues
-
 ## [GistPad](https://marketplace.visualstudio.com/items?itemName=vsls-contrib.gistfs)
 
 > Allows you to manage GitHub Gists entirely within the editor. You can open, create, delete, fork, star and clone gists, and then seamlessly begin editing files as if they were local. It's like your very own developer library for building and referencing code snippets, commonly used config/scripts, programming-related notes/documentation, and interactive samples.
 
-![GistPad gist management](https://user-images.githubusercontent.com/116461/69910156-96274b80-13fe-11ea-9be4-d801f4e9c377.gif)
+![GistPad gist management](screenshots/gistpad-gist-management.gif)
 
 ## [GitHub Actions](https://marketplace.visualstudio.com/items?itemName=github.vscode-github-actions)
 
 > Shows GitHub Actions workflows and runs
 
-## [GitHub Repositories](https://marketplace.visualstudio.com/items?itemName=GitHub.remotehub)
-
-> Remotely browse and edit any GitHub repository
-
 ## [GitHub Pull Request Monitor](https://marketplace.visualstudio.com/items?itemName=erichbehrens.pull-request-monitor)
 
 > This extension uses the GitHub api to monitor the state of your pull requests and let you know when it's time to merge or if someone requested changes.
 
-![GitHub Pull Request Monitor](https://raw.githubusercontent.com/erichbehrens/pull-request-monitor/master/images/statusBarItems.png)
+![GitHub Pull Request Monitor](screenshots/github-pull-request-monitor.png)
+
+## [GitHub Pull Requests and Issues](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github)
+
+> Review and manage GitHub pull requests and issues
+
+## [GitHub Repositories](https://marketplace.visualstudio.com/items?itemName=GitHub.remotehub)
+
+> Remotely browse and edit any GitHub repository
 
 # Productivity
-
-## [ARM Template Viewer](https://marketplace.visualstudio.com/items?itemName=bencoleman.armview)
-
-> Displays a graphical preview of Azure Resource Manager (ARM) templates. The view will show all resources with the official Azure icons and also linkage between the resources.
-
-![Displays a graphical preview of Azure Resource Manager (ARM) templates](https://raw.githubusercontent.com/benc-uk/armview-vscode/master/assets/readme/screen1.png)
 
 ## [Azure Cosmos DB](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-cosmosdb)
 
 > Browse your database inside the vs code editor
 
-![Browse your database inside the vs code editor animation](https://media.giphy.com/media/fnK9fzP80e7YfO7JAq/giphy.gif)
+![Browse your database inside the vs code editor animation](screenshots/browse-your-database-inside-the-vs-code-editor-animation.gif)
 
 ## [Azure IoT Toolkit](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.azure-iot-toolkit)
 
 > Everything you need for the Azure IoT development: Interact with Azure IoT Hub, manage devices connected to Azure IoT Hub, and develop with code snippets for Azure IoT Hub
 
-![Code snippets for Azure IoT Hub screenshot](https://raw.githubusercontent.com/formulahendry/vscode-azure-iot-toolkit/master/images/device-explorer.png)
+![Code snippets for Azure IoT Hub screenshot](screenshots/code-snippets-for-azure-iot-hub-screenshot.png)
+
+## [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments)
+
+> The Better Comments extension will help you create more human-friendly comments in your code.
 
 ## [Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks)
 
 > Mark lines and jump to them
 
-## [Microsoft Edge Tools](https://marketplace.visualstudio.com/items?itemName=ms-edgedevtools.vscode-edge-devtools)
+## [Clipboard Manager](https://marketplace.visualstudio.com/items?itemName=EdgardMessias.clipboard-manager)
 
-> Use the Microsoft Edge browser's DevTools (Elements, Network, Console) and an in-editor browser preview directly inside VS Code.
+> Keeps a history of your copies and cuts so you can pick any earlier entry to paste again.
 
 ## [Color Tabs](https://marketplace.visualstudio.com/items?itemName=orepor.color-tabs-vscode-ext)
 
 > An extension for big projects or monorepos that colors your tab/titlebar based on the current package
 
-![Color your tabs and/or titlebar based on regex](https://raw.githubusercontent.com/oreporan/color-tabs-vscode/master/docs/coverGif.gif)
-
-## [Create tests](https://marketplace.visualstudio.com/items?itemName=hardikmodha.create-tests)
-
-> An extension to quickly generate test files.
-
-![Create tests extension animation](https://media.giphy.com/media/1iqPhENd8SLd9SggeX/giphy.gif)
+![Color your tabs and/or titlebar based on regex](screenshots/color-your-tabs-and-or-titlebar-based-on-regex.gif)
 
 ## [Dendron](https://marketplace.visualstudio.com/items?itemName=dendron.dendron)
 
 > An extension that can turn Visual Studio Code into a PKM tool, with excellent UX, using Markdown files to organize and reference any amount of knowledge. Whether you organize your notes with PARA or Zettelkasten, link notes together like Roam, or simply create notes in an ad-hoc manner, Dendron can help. Think of it as a second brain to help you make sense of all the information you care about. Bonus: Dendron can also publish a static site via NextJS if also using `dendron-cli`.
 
-![dendron.dendron](https://foundation-prod-assetspublic53c57cce-8cpvgjldwysl.s3-us-west-2.amazonaws.com/assets/images/graph-intro.gif)
+![dendron.dendron](screenshots/dendron-dendron.gif)
+
+## [DevDb](https://marketplace.visualstudio.com/items?itemName=damms005.devdb)
+
+> A zero-config database GUI that auto-loads and lets you browse your database directly inside VS Code.
 
 ## [Duplicate Action](https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-duplicate)
 
 > Ability to duplicate files and directories.
 
-## [Error Lens](https://marketplace.visualstudio.com/items?itemName=usernamehw.errorlens)
+## [ES JS Snippets](https://marketplace.visualstudio.com/items?itemName=r5n.es-js-snippets)
 
-> Show language diagnostics inline (errors/warnings/...).
+> Maintained fork of the ES7 React/Redux/React-Native snippets, with snippets for modern JavaScript, TypeScript, React, and related libraries.
 
-![error lens demo gif](https://user-images.githubusercontent.com/9638156/71784742-de421b00-3007-11ea-8862-8c6ea2836202.gif)
+## [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
+
+> View git log, file or line History
+
+## [GitHub Copilot](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot)
+
+> AI pair programmer that suggests whole lines and functions as you type, with an in-editor chat.
+
+## [gitignore](https://marketplace.visualstudio.com/items?itemName=codezombiech.gitignore)
+
+> Add `.gitignore` files from the github/gitignore templates, with language support for `.gitignore` files.
+
+## [GitLab Workflow](https://marketplace.visualstudio.com/items?itemName=gitlab.gitlab-workflow)
+> Adds a GitLab sidebar icon to view issues, merge requests and other GitLab resources.  You can also view the results of your GitLab CI/CD pipeline and check the syntax of your `.gitlab-ci.yml`.
+
+## [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+
+> Provides Git CodeLens information (most recent commit, # of authors), on-demand inline blame annotations, status bar blame information, file and blame history explorers, and commands to compare changes with the working tree or previous versions.
+
+![GitLens inline git information animation](screenshots/gitlens-inline-git-information-animation.gif)
+
+## [GitLink](https://marketplace.visualstudio.com/items?itemName=qezhu.gitlink)
+
+> GoTo current file's online link in browser and Copy the link in clipboard.
+
+![GoTo current file online animation](screenshots/goto-current-file-online-animation.gif)
+
+## [Git Project Manager](https://marketplace.visualstudio.com/items?itemName=felipecaputo.git-project-manager)
+
+> Automatically indexes your git projects and lets you easily toggle between them
+
+## [Gradle Tasks](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-gradle)
+
+> Run gradle tasks in VS Code.
+
+![Gradle Tasks](screenshots/gradle-tasks.png)
+
+## [Hex Editor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.hexeditor)
+
+> Microsoft's hex editor for viewing and editing binary files.
+
+## [httpYac](https://marketplace.visualstudio.com/items?itemName=anweber.vscode-httpyac)
+
+> Send HTTP, REST, GraphQL, gRPC, WebSocket and MQTT requests directly from VS Code.
+
+## [i18n Ally](https://marketplace.visualstudio.com/items?itemName=Lokalise.i18n-ally)
+
+> 🌍 All in one i18n extension for VSCode
+
+![i18n Ally](screenshots/i18n-ally.png)
+
+## [Import Cost](https://marketplace.visualstudio.com/items?itemName=wix.vscode-import-cost)
+
+> This extension will display inline in the editor the size of the imported package. The extension utilizes webpack with babili-webpack-plugin in order to detect the imported size.
+
+## [Instant Markdown](https://marketplace.visualstudio.com/items?itemName=dbankier.vscode-instant-markdown)
+
+>Simply, edit markdown documents in vscode and instantly preview it in your browser as you type.
+
+![Instant Markdown Screencast](screenshots/instant-markdown-screencast.gif)
+
+## [Jira and Bitbucket](https://marketplace.visualstudio.com/items?itemName=Atlassian.atlascode)
+
+> Bringing the power of Jira and Bitbucket to VS Code - With Atlassian for VS Code you can create and view issues, start work on issues, create pull requests, do code reviews, start builds, get build statuses and more!
+
+![Jira and Bitbucket workflow](screenshots/jira-and-bitbucket-workflow.gif)
+
+## [Kanban](https://marketplace.visualstudio.com/items?itemName=mkloubert.vscode-kanban)
+
+![kanban](screenshots/kanban.gif)
+
+> Simple Kanban board for use in Visual Studio Code, with time tracking and Markdown support.
+
+## [Keploy](https://marketplace.visualstudio.com/items?itemName=Keploy.keployio)
+
+> Generate unit tests and API tests with mocks from your application traffic.
+
+## [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
+
+> Launch a development local Server with live reload feature for static & dynamic pages.
+
+![live-server](screenshots/live-server.gif)
+
+## [Microsoft Edge Tools](https://marketplace.visualstudio.com/items?itemName=ms-edgedevtools.vscode-edge-devtools)
+
+> Use the Microsoft Edge browser's DevTools (Elements, Network, Console) and an in-editor browser preview directly inside VS Code.
+
+## [MongoDB for VS Code](https://marketplace.visualstudio.com/items?itemName=mongodb.mongodb-vscode)
+
+> Connect to MongoDB, browse collections and run queries in playgrounds.
+
+## [ngrok for VSCode](https://marketplace.visualstudio.com/items?itemName=philnash.ngrok-for-vscode)
+
+> ngrok allows you to expose a web server running on your local machine to the internet. Just tell ngrok what port your web server is listening on. This extension allows you to control [ngrok](https://ngrok.com/) from the VSCode command palette
+
+![ngrok for VSCode](screenshots/ngrok-for-vscode.gif)
+
+## [npm Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.npm-intellisense)
+
+> Visual Studio Code plugin that autocompletes npm modules in import statements.
+
+![npm-intellisense](screenshots/npm-intellisense.gif)
+
+## [Parameter Hints](https://marketplace.visualstudio.com/items?itemName=DominicVonk.parameter-hints)
+
+> Provides parameter hints on function calls in JS/TS/PHP files.
+
+![Parameter Hints](screenshots/parameter-hints.png)
+
+## [Partial Diff](https://marketplace.visualstudio.com/items?itemName=ryu1kn.partial-diff)
+
+> Compare (diff) text selections within a file, across different files, or to the clipboard
+
+![Partial Diff](screenshots/partial-diff.gif)
+
+## [Paste JSON as Code](https://marketplace.visualstudio.com/items?itemName=quicktype.quicktype)
+
+> Infer the structure of JSON and paste is as types in many programming languages
+
+![Paste JSON as Code](screenshots/paste-json-as-code.gif)
+
+## [Path Autocomplete](https://marketplace.visualstudio.com/items?itemName=ionutvmi.path-autocomplete)
+
+> Provides path completion for visual studio code.
+
+![Path Autocomplete](screenshots/path-autocomplete.gif)
+
+## [Path IntelliSense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense)
+
+> Visual Studio Code plugin that autocompletes filenames
+
+![Autocompletion for filenames animation](screenshots/autocompletion-for-filenames-animation.gif)
+
+## [Peacock](https://marketplace.visualstudio.com/items?itemName=johnpapa.vscode-peacock)
+
+> Subtly change the color of your VS Code workspace — ideal for telling apart identical windows or monorepo projects.
+
+## [Print](https://marketplace.visualstudio.com/items?itemName=pdconsec.vscode-print)
+
+> Print converts the code being edited into an HTML file, displays it by browser and prints it.
+
+![Print](screenshots/print.gif)
+
+## [Project Dashboard](https://marketplace.visualstudio.com/items?itemName=kruemelkatze.vscode-dashboard)
+
+> VSCode Project Dashboard is a Visual Studio Code extension that lets you organize your projects in a speed-dial like manner. Pin your frequently visited folders, files, and SSH remotes onto a dashboard to access them quickly.
+
+![Project Dashboard](screenshots/project-dashboard.gif)
+
+## [Project Manager](https://marketplace.visualstudio.com/items?itemName=alefragnani.project-manager)
+
+> Easily switch between projects.
+
+![Switch between projects screenshot](./screenshots/project-manager.png)
+
+## [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv)
+> Highlight columns in comma, tab, semicolon and pipe separated files, consistency check and linting with CSVLint, multi-cursor column editing, column trimming and realignment, and SQL-style querying with RBQL.
+
+![Rainbow CSV](screenshots/rainbow-csv.png)
+
+## [Remote Development](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)
+
+> Allows users to open any folder in a container, on a remote machine, container or in Windows Subsystem for Linux(WSL) and take advantage of VS Code's full feature set.
+
+![Remote SSH extension at work](screenshots/remote-ssh-extension-at-work.gif)
+
+## [REST Client](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
+
+> Allows you to send HTTP request and view the response in Visual Studio Code directly.
+
+![Send HTTP request and view response animation](screenshots/send-http-request-and-view-response-animation.gif)
+
+## [SemanticDiff](https://marketplace.visualstudio.com/items?itemName=semanticdiff.semanticdiff)
+
+> Language-aware diffs that ignore formatting-only changes and highlight the meaningful edits.
+
+## [SonarQube for IDE](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode)
+
+> Detects bugs, code smells and security issues in real time across many languages (formerly SonarLint).
+
+## [Text Power Tools](https://marketplace.visualstudio.com/items?itemName=qcz.text-power-tools)
+
+> All-in-one extension for text manipulation: filtering (grep), remove lines, insert number sequences and GUIDs, format content as table, change case, converting numbers and more. Great for finding information in logs and manipulating text.
+
+![Text Power Tools](screenshots/text-power-tools.gif)
+
+## [Timing](https://marketplace.visualstudio.com/items?itemName=HaaLeo.timing)
+
+> Time converter extension to convert timestamps from/to various formats and insert them on demand or just display them. It further provides a neat hover provider to beautify epoch timestamps instantly. All features are highly customizable.
+
+![Timing](screenshots/timing.gif)
+
+## [Todo Tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree)
+
+> Custom keywords, highlighting, and colors for TODO comments. As well as a sidebar to view all your current tags.
+
+![Todo Tree](screenshots/todo-tree.png)
 
 ## [Toggle](https://marketplace.visualstudio.com/items?itemName=rebornix.toggle)
 
@@ -705,242 +909,15 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 ![Toggle example demo](screenshots/toggle-example.gif)
 
-## [ES7 React/Redux/GraphQL/React-Native snippets](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets)
-
-> Provides Javascript and React/Redux snippets in ES7
-
-![es7-reactreduxgraphqlreact-native-snippets](https://user-images.githubusercontent.com/37667437/46757404-aa365800-cce7-11e8-80ca-9207b7a68dea.png)
-
-### [Gi](https://marketplace.visualstudio.com/items?itemName=rubbersheep.gi)
-> Generating .gitignore files made easy.
-
-![.gitignore generation animation](https://raw.githubusercontent.com/hasit/vscode-gi/master/assets/gi.gif)
-
-## [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
-
-> View git log, file or line History
-
-## [Git Project Manager](https://marketplace.visualstudio.com/items?itemName=felipecaputo.git-project-manager)
-
-> Automatically indexes your git projects and lets you easily toggle between them
-
-## [GitLink](https://marketplace.visualstudio.com/items?itemName=qezhu.gitlink)
-
-> GoTo current file's online link in browser and Copy the link in clipboard.
-
-![GoTo current file online animation](https://raw.githubusercontent.com/qinezh/vscode-gitlink/master/images/how_to_use_it.gif)
-
-## [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
-
-> Provides Git CodeLens information (most recent commit, # of authors), on-demand inline blame annotations, status bar blame information, file and blame history explorers, and commands to compare changes with the working tree or previous versions.
-
-![GitLens inline git information animation](https://raw.githubusercontent.com/gitkraken/vscode-gitlens/main/images/docs/revision-navigation.gif)
-
-## [GitLab Workflow](https://marketplace.visualstudio.com/items?itemName=gitlab.gitlab-workflow)
-> Adds a GitLab sidebar icon to view issues, merge requests and other GitLab resources.  You can also view the results of your GitLab CI/CD pipeline and check the syntax of your `.gitlab-ci.yml`.
-
-#### [Gradle Tasks](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-gradle)
-
-> Run gradle tasks in VS Code.
-
-![Gradle Tasks](https://raw.githubusercontent.com/microsoft/vscode-gradle/develop/images/gradle-tasks-view.png)
-
-## [Icon Fonts](https://marketplace.visualstudio.com/items?itemName=idleberg.icon-fonts)
-
-> Snippets for popular icon fonts such as Font Awesome, Ionicons, Glyphicons, Octicons, Material Design Icons and many more!
-
-## [Import Cost](https://marketplace.visualstudio.com/items?itemName=wix.vscode-import-cost)
-
-> This extension will display inline in the editor the size of the imported package. The extension utilizes webpack with babili-webpack-plugin in order to detect the imported size.
-
-## [Jira and Bitbucket](https://marketplace.visualstudio.com/items?itemName=Atlassian.atlascode)
-
-> Bringing the power of Jira and Bitbucket to VS Code - With Atlassian for VS Code you can create and view issues, start work on issues, create pull requests, do code reviews, start builds, get build statuses and more!
-
-![Jira and Bitbucket workflow](https://bitbucket.org/atlassianlabs/atlascode/raw/master/.readme/dev-workflow.gif)
-
-## [Find-Jump](https://marketplace.visualstudio.com/items?itemName=usernamehw.find-jump)
-
-> Fast label-based cursor movement — jump to anywhere visible by typing a few characters (in the spirit of Atom's Jumpy).
-
-## [Kanban](https://marketplace.visualstudio.com/items?itemName=mkloubert.vscode-kanban)
-
-![kanban](https://raw.githubusercontent.com/mkloubert/vscode-kanban/master/img/demo1.gif)
-
-> Simple Kanban board for use in Visual Studio Code, with time tracking and Markdown support.
-
-## [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
-
-> Launch a development local Server with live reload feature for static & dynamic pages.
-
-![live-server](https://raw.githubusercontent.com/ritwickdey/vscode-live-server/master/images/Screenshot/vscode-live-server-animated-demo.gif)
-
-## [Clipboard Manager](https://marketplace.visualstudio.com/items?itemName=EdgardMessias.clipboard-manager)
-
-> Keeps a history of your copies and cuts so you can pick any earlier entry to paste again.
-
-## [ngrok for VSCode](https://marketplace.visualstudio.com/items?itemName=philnash.ngrok-for-vscode)
-
-> ngrok allows you to expose a web server running on your local machine to the internet. Just tell ngrok what port your web server is listening on. This extension allows you to control [ngrok](https://ngrok.com/) from the VSCode command palette
-
-![ngrok for VSCode](https://raw.githubusercontent.com/philnash/ngrok-for-vscode/master/images/start.gif)
-
-## [Dotnet Core Test Explorer](https://marketplace.visualstudio.com/items?itemName=formulahendry.dotnet-test-explorer)
-
-> View and run your .NET Core tests directly in the editor.
-
-![View and run your .NET Core tests directly in the editor animation](https://raw.githubusercontent.com/formulahendry/vscode-dotnet-test-explorer/master/images/test-explorer.gif)
-
-## [i18n Ally](https://marketplace.visualstudio.com/items?itemName=Lokalise.i18n-ally)
-
-> 🌍 All in one i18n extension for VSCode
-
-![i18n Ally](https://raw.githubusercontent.com/lokalise/i18n-ally/master/screenshots/overview.png)
-
-## [Instant Markdown](https://marketplace.visualstudio.com/items?itemName=dbankier.vscode-instant-markdown)
-
->Simply, edit markdown documents in vscode and instantly preview it in your browser as you type.
-
-![Instant Markdown Screencast](https://raw.githubusercontent.com/dbankier/vscode-instant-markdown/master/vscode-instant-markdown.gif)
-
-## [npm Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.npm-intellisense)
-
-> Visual Studio Code plugin that autocompletes npm modules in import statements.
-
-![npm-intellisense](https://raw.githubusercontent.com/ChristianKohler/NpmIntellisense/master/images/auto_complete.gif)
-
-## [Parameter Hints](https://marketplace.visualstudio.com/items?itemName=DominicVonk.parameter-hints)
-
-> Provides parameter hints on function calls in JS/TS/PHP files.
-
-![Parameter Hints](https://raw.githubusercontent.com/dominicvonk/vscode-parameter-hints/master/preview.png)
-
-## [Partial Diff](https://marketplace.visualstudio.com/items?itemName=ryu1kn.partial-diff)
-
-> Compare (diff) text selections within a file, across different files, or to the clipboard
-
-![Partial Diff](https://raw.githubusercontent.com/ryu1kn/vscode-partial-diff/master/images/public.gif)
-
-### [Paste JSON as Code](https://marketplace.visualstudio.com/items?itemName=quicktype.quicktype)
-
-> Infer the structure of JSON and paste is as types in many programming languages
-
-![Paste JSON as Code](https://raw.githubusercontent.com/quicktype/quicktype-vscode/master/media/demo.gif)
-
-## [Path Autocomplete](https://marketplace.visualstudio.com/items?itemName=ionutvmi.path-autocomplete)
-
-> Provides path completion for visual studio code.
-
-![Path Autocomplete](https://raw.githubusercontent.com/ionutvmi/path-autocomplete/master/demo/path-autocomplete.gif)
-
-## [Path IntelliSense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense)
-
-> Visual Studio Code plugin that autocompletes filenames
-
-![Autocompletion for filenames animation](https://i.giphy.com/iaHeUiDeTUZuo.gif)
-
-## [Power Tools](https://marketplace.visualstudio.com/items?itemName=egomobile.vscode-powertools)
-
-> Extends Visual Studio Code via things like Node.js based scripts or shell commands, without writing separate extensions
-
-![Power Tools](https://raw.githubusercontent.com/egomobile/vscode-powertools/master/img/demo.gif)
-
-## [PrintCode](https://marketplace.visualstudio.com/items?itemName=nobuhito.printcode)
-
-> PrintCode converts the code being edited into an HTML file, displays it by browser and prints it.
-
-![PrintCode](https://raw.githubusercontent.com/nobuhito/vscode.printcode/master/printcode.gif)
-
-## [Project Manager](https://marketplace.visualstudio.com/items?itemName=alefragnani.project-manager)
-
-> Easily switch between projects.
-
-![Switch between projects screenshot](./screenshots/project-manager.png)
-
-## [Project Dashboard](https://marketplace.visualstudio.com/items?itemName=kruemelkatze.vscode-dashboard)
-
-> VSCode Project Dashboard is a Visual Studio Code extension that lets you organize your projects in a speed-dial like manner. Pin your frequently visited folders, files, and SSH remotes onto a dashboard to access them quickly.
-
-![Project Dashboard](https://user-images.githubusercontent.com/5564731/79053450-b7663700-7c3d-11ea-8498-bbfe7723b47f.gif)
-
-## [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv)
-> Highlight columns in comma, tab, semicolon and pipe separated files, consistency check and linting with CSVLint, multi-cursor column editing, column trimming and realignment, and SQL-style querying with RBQL.
-
-![Rainbow CSV](https://i.imgur.com/PRFKVIN.png)
-
-## [Remote Development](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)
-
-> Allows users to open any folder in a container, on a remote machine, container or in Windows Subsystem for Linux(WSL) and take advantage of VS Code's full feature set.
-
-![Remote SSH extension at work](https://microsoft.github.io/vscode-remote-release/images/ssh-readme.gif)
-
-## [REST Client](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
-
-> Allows you to send HTTP request and view the response in Visual Studio Code directly.
-
-![Send HTTP request and view response animation](https://raw.githubusercontent.com/Huachao/vscode-restclient/master/images/usage.gif)
-
-## [Text Power Tools](https://marketplace.visualstudio.com/items?itemName=qcz.text-power-tools)
-
-> All-in-one extension for text manipulation: filtering (grep), remove lines, insert number sequences and GUIDs, format content as table, change case, converting numbers and more. Great for finding information in logs and manipulating text.
-
-![Text Power Tools](https://raw.githubusercontent.com/qcz/vscode-text-power-tools/89a1d9d7be3edfc9bcf112fe427c662655cb60cc/images/filtering.gif)
-
-## [Todo Tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree)
-
-> Custom keywords, highlighting, and colors for TODO comments. As well as a sidebar to view all your current tags.
-
-![Todo Tree](https://raw.githubusercontent.com/Gruntfuggly/todo-tree/master/resources/screenshot.png)
-
 ## [Toggle Quotes](https://marketplace.visualstudio.com/items?itemName=BriteSnow.vscode-toggle-quotes)
 
 > Cycle between single, double and backtick quotes
 
-![Toggle Quotes](https://d3vv6lp55qjaqc.cloudfront.net/items/2V092N0u2O1a393Y0f28/Screen%20Recording%202018-10-04%20at%2009.26%20AM.gif?X-CloudApp-Visitor-Id=26998&v=e2908c88)
-
-## [Typescript Destructure](https://marketplace.visualstudio.com/items?itemName=tusaeff.vscode-typescript-destructure-plugin)
-
-> TypeScript Language Service Plugin providing a set of source actions for easy objects destructuring
-
-![Typescript Destructure](https://raw.githubusercontent.com/tusaeff/vscode-typescript-destructure-plugin/master/assets/destructure-to-constant.gif)
-
-## [WakaTime](https://marketplace.visualstudio.com/items?itemName=WakaTime.vscode-wakatime)
-
-> Automatic time tracker and productivity dashboard showing how long you coded in each project, file, branch, and language.
-
-## [Timing](https://marketplace.visualstudio.com/items?itemName=HaaLeo.timing)
-
-> Time converter extension to convert timestamps from/to various formats and insert them on demand or just display them. It further provides a neat hover provider to beautify epoch timestamps instantly. All features are highly customizable.
-
-![Timing](https://raw.githubusercontent.com/HaaLeo/vscode-timing/master/doc/Convert_Sample.gif)
-
-## [httpYac](https://marketplace.visualstudio.com/items?itemName=anweber.vscode-httpyac)
-
-> Send HTTP, REST, GraphQL, gRPC, WebSocket and MQTT requests directly from VS Code.
-
-## [DevDb](https://marketplace.visualstudio.com/items?itemName=damms005.devdb)
-
-> A zero-config database GUI that auto-loads and lets you browse your database directly inside VS Code.
-
-## [Keploy](https://marketplace.visualstudio.com/items?itemName=Keploy.keployio)
-
-> Generate unit tests and API tests with mocks from your application traffic.
-
-## [SemanticDiff](https://marketplace.visualstudio.com/items?itemName=semanticdiff.semanticdiff)
-
-> Language-aware diffs that ignore formatting-only changes and highlight the meaningful edits.
+![Toggle Quotes](screenshots/toggle-quotes.gif)
 
 ## [Trunk](https://marketplace.visualstudio.com/items?itemName=Trunk.io)
 
 > Meta-linter and formatter that runs and manages many linters/formatters from one config, plus check, test and merge tooling.
-
-## [Peacock](https://marketplace.visualstudio.com/items?itemName=johnpapa.vscode-peacock)
-
-> Subtly change the color of your VS Code workspace — ideal for telling apart identical windows or monorepo projects.
-
-## [GitHub Copilot](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot)
-
-> AI pair programmer that suggests whole lines and functions as you type, with an in-editor chat.
 
 ## [twinny](https://marketplace.visualstudio.com/items?itemName=rjmacarthy.twinny)
 
@@ -948,15 +925,23 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 ![twinny](./screenshots/twinny.gif)
 
+## [Typescript Destructure](https://marketplace.visualstudio.com/items?itemName=tusaeff.vscode-typescript-destructure-plugin)
+
+> TypeScript Language Service Plugin providing a set of source actions for easy objects destructuring
+
+![Typescript Destructure](screenshots/typescript-destructure.gif)
+
+## [WakaTime](https://marketplace.visualstudio.com/items?itemName=WakaTime.vscode-wakatime)
+
+> Automatic time tracker and productivity dashboard showing how long you coded in each project, file, branch, and language.
+
+# Pair programming
+
+## [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)
+
+> Visual Studio Live Share enables you to collaboratively edit and debug with others in real time, regardless what programming languages you're using or app types you're building.
+
 # Formatting & Beautification
-
-## [Better Align](https://marketplace.visualstudio.com/items?itemName=wwm.better-align)
-
-> Align your code by colon(:), assignment(=,+=,-=,*=,/=) and arrow(=>). It has additional support for comma-first coding style and trailing comment.
->
-> And it doesn't require you to select what to be aligned, the extension will figure it out by itself.
-
-![Better Align](https://raw.githubusercontent.com/WarWithinMe/better-align/master/images/2.gif)
 
 ## Auto Rename Tag
 
@@ -964,7 +949,13 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 > Auto rename paired HTML/XML tags
 
-![Auto rename paired HTML/XML tags animation](https://raw.githubusercontent.com/formulahendry/vscode-auto-rename-tag/master/images/usage.gif)
+## [Better Align](https://marketplace.visualstudio.com/items?itemName=Chouzz.vscode-better-align)
+
+> Align your code by colon(:), assignment(=,+=,-=,*=,/=) and arrow(=>). It has additional support for comma-first coding style and trailing comment.
+>
+> And it doesn't require you to select what to be aligned, the extension will figure it out by itself.
+
+![Better Align](screenshots/better-align.gif)
 
 ## [html2pug](https://marketplace.visualstudio.com/items?itemName=dbalas.vscode-html2pug)
 
@@ -974,57 +965,53 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 > Paste code with "correct" indentation
 
-![Indentation of pasted code animation](https://github.com/vikrantnegi/vscode-personal-preference-setting/blob/master/screenshots/pasteandindent.gif)
+![Indentation of pasted code animation](screenshots/indentation-of-pasted-code-animation.gif)
 
 ## [Sort Lines](https://marketplace.visualstudio.com/items?itemName=Tyriar.sort-lines)
 
 > Sorts lines of text in specific order
 
-![Sorts lines of text in specific order animation](https://raw.githubusercontent.com/Tyriar/vscode-sort-lines/master/images/usage-animation.gif)
+![Sorts lines of text in specific order animation](screenshots/sorts-lines-of-text-in-specific-order-animation.gif)
 
 ## [Surround](https://marketplace.visualstudio.com/items?itemName=yatki.vscode-surround)
 
 > A simple yet powerful extension to add wrapper templates around your code blocks.
 
-![Wrap a template around a code block](https://raw.githubusercontent.com/yatki/vscode-surround/master/images/demo.gif)
+![Wrap a template around a code block](screenshots/wrap-a-template-around-a-code-block.gif)
 
 ## [Wrap Selection](https://marketplace.visualstudio.com/items?itemName=konstantin.wrapSelection)
 
 > Wraps selection or multiple selections with symbol or multiple symbols
 
-![Wraps selection or multiple selections with symbol or multiple symbols animation](https://github.com/gko/wrap/blob/master/features.gif)
+![Wraps selection or multiple selections with symbol or multiple symbols animation](screenshots/wraps-selection-or-multiple-selections-with-symbol-or-multiple-symbols-animation.gif)
 
 ## [Formatting Toggle](https://marketplace.visualstudio.com/items?itemName=tombonnike.vscode-status-bar-format-toggle)
 
 > Allows you to toggle your formatter on and off with a simple click
 
-## [shell-format](https://github.com/foxundermoon/vs-shell-format)
+## [shell-format](https://marketplace.visualstudio.com/items?itemName=foxundermoon.shell-format)
 > shell script & Dockerfile & dotenv format
 
-![shell-format](https://raw.githubusercontent.com/foxundermoon/vs-shell-format/master/image/shell_format.gif)
+![shell-format](screenshots/shell-format.gif)
 
 ## [Vscode Google Translate](https://marketplace.visualstudio.com/items?itemName=funkyremi.vscode-google-translate)
 > Quickly translate selected text right in your code
 
-![Vscode Google Translate](https://raw.githubusercontent.com/funkyremi/vscode-google-translate/master/demo.gif)
+![Vscode Google Translate](screenshots/vscode-google-translate.gif)
 
 ## Explorer Icons
 
 ### [City Lights Icons](https://marketplace.visualstudio.com/items?itemName=Yummygum.city-lights-icon-vsc)
 
-![City Lights Icons](https://raw.githubusercontent.com/yummygum/city-lights-icons-vsc/master/city-lights-icon-preview.gif)
-
-### [VSCode Icons](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons)
-
-![VSCode Icons](https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/images/screenshot.gif)
-
-### [Seti Icons](https://marketplace.visualstudio.com/items?itemName=qinjia.seti-icons)
-
-![Seti Icons](https://raw.githubusercontent.com/hellopao/vscode-seti-icons/master/screenshot.png)
+![City Lights Icons](screenshots/city-lights-icons.gif)
 
 ### [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
 
-![Material Icon Theme](https://raw.githubusercontent.com/PKief/vscode-material-icon-theme/master/images/fileIcons.png)
+![Material Icon Theme](screenshots/material-icon-theme.png)
+
+### [VSCode Icons](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons)
+
+![VSCode Icons](screenshots/vscode-icons.gif)
 
 # Uncategorized
 
@@ -1033,6 +1020,10 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > Inspect audio beside code and dataset manifests with waveforms, spectrograms, per-channel playback, and selection analysis. Supports raw PCM, Kaldi WAV Ark entries, and Remote SSH workspaces.
 
 ![AudioLens](./screenshots/audiolens.gif)
+
+## [carbon-now-sh](https://marketplace.visualstudio.com/items?itemName=ericadamski.carbon-now-sh)
+ > Send your code to [carbon.now.sh](https://carbon.now.sh).
+ ![Send your code to carbon.now.sh animation](screenshots/send-your-code-to-carbon-now-sh-animation.gif)
 
 ## [Claude Code Manager](https://marketplace.visualstudio.com/items?itemName=vishalguptax.claude-manager)
 
@@ -1044,68 +1035,67 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 > Play interactive tutorials in your favorite editor.
 
-![CodeRoad Demo](https://raw.githubusercontent.com/coderoad/coderoad-vscode/master/docs/static/gif/coderoad-example.gif)
+![CodeRoad Demo](screenshots/coderoad-demo.gif)
 
 ## [Code Runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner)
 
 > Run code snippet or code file for multiple languages: C, C++, Java, JavaScript, PHP, Python, Perl, Ruby, Go, Lua, Groovy, PowerShell, BAT/CMD, BASH/SH, F# Script, C# Script, VBScript, TypeScript, CoffeeScript, Scala, Swift, Julia, Crystal, OCaml Script
 
-![Run a snippet or file animation](https://raw.githubusercontent.com/formulahendry/vscode-code-runner/master/images/usage.gif)
+![Run a snippet or file animation](screenshots/run-a-snippet-or-file-animation.gif)
 
 ## [Code Time](https://marketplace.visualstudio.com/items?itemName=softwaredotcom.swdc-vscode)
 
 > Automatic time reports by project and other programming metrics right in VS Code.
 
-![Code Time](https://camo.githubusercontent.com/918d2dfc585074f3b20566723f3ab8ce32e9d23e/68747470733a2f2f737764632d7673636f64652e73332d75732d776573742d312e616d617a6f6e6177732e636f6d2f636f64652d74696d652d66656174757265732e706e67)
-
 ## [Color Highlight](https://marketplace.visualstudio.com/items?itemName=naumovs.color-highlight)
 
 > Highlight web colors in your editor
 
-![Highlight web colors in your editor screenshot](https://cdn-images-1.medium.com/v2/resize:fit:1600/1*ZwE7OHKR5opvDCJJOw9KeQ.png)
-
-## [Output Colorizer](https://marketplace.visualstudio.com/items?itemName=IBM.output-colorizer)
-> Syntax highlighting for the VS Code Output Panel and log files
-
-![IBM.output-colorizer](https://raw.githubusercontent.com/IBM-Bluemix/vscode-log-output-colorizer/master/github-assets/screenshot-1.jpg)
+![Highlight web colors in your editor screenshot](screenshots/highlight-web-colors-in-your-editor-screenshot.png)
 
 ## [Dash](https://marketplace.visualstudio.com/items?itemName=deerawan.vscode-dash)
 
 > Dash integration in Visual Studio Code
 
-![Dash integration screenshot](https://cdn-images-1.medium.com/v2/resize:fit:2000/1*sqGllC-pgXNaEBfB-cxG9Q.png)
+![Dash integration screenshot](screenshots/dash-integration-screenshot.png)
 
-## [Edit with Shell Command](https://marketplace.visualstudio.com/items?itemName=ryu1kn.edit-with-shell)
+## [Document Viewer](https://marketplace.visualstudio.com/items?itemName=SyncfusionInc.Document-Viewer-VSCode-Extensions)
 
-> Leverage your favourite shell commands to edit text
-
-![Edit with Shell Command](https://raw.githubusercontent.com/ryu1kn/vscode-edit-with-shell/master/images/animations/public.gif)
+> View Word, Excel, PDF, Markdown and CSV files directly inside VS Code.
 
 ## [Editor Config for VS Code](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
 
 > Editor Config for VS Code
 
-## [SFTP](https://marketplace.visualstudio.com/items?itemName=Natizyskunk.sftp)
+## [Edit with Shell Command](https://marketplace.visualstudio.com/items?itemName=ryu1kn.edit-with-shell)
 
-> Sync files to a remote server over SFTP/FTP, with upload-on-save, diff and remote browsing. Maintained successor to the original liximomo SFTP extension.
+> Leverage your favourite shell commands to edit text
 
-## [Highlight JSX/HTML tags](https://marketplace.visualstudio.com/items?itemName=vincaslt.highlight-matching-tag)
-
-> Highlights matching tags in the file.
-
-![](https://camo.githubusercontent.com/010b886fb93f49c56e4c7308ba0a5a1aca8a2db7/68747470733a2f2f692e696d67626f782e636f6d2f4455584c467657372e676966)
+![Edit with Shell Command](screenshots/edit-with-shell-command.gif)
 
 ## [Indent Rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow)
 
 > A simple extension to make indentation more readable.
 
-![indent-rainbow](https://raw.githubusercontent.com/oderwat/vscode-indent-rainbow/master/assets/example.png)
+![indent-rainbow](screenshots/indent-rainbow.png)
+
+## [Interface generator](https://marketplace.visualstudio.com/items?itemName=dotup.dotup-vscode-interface-generator)
+
+> Quickly generate interface definitions from typescript class
+
+![Interface generator](screenshots/interface-generator.gif)
 
 ## [iTerm2 Theme Sync](https://marketplace.visualstudio.com/items?itemName=tusaeff.vscode-iterm2-theme-sync)
 
 > Syncs selected VSCode theme with iTerm2 color profile
 
-![iTerm2 Theme Sync](https://raw.githubusercontent.com/tusaeff/vscode-iterm2-theme-sync/master/screencast.gif)
+![iTerm2 Theme Sync](screenshots/iterm2-theme-sync.gif)
+
+## [JFrog](https://marketplace.visualstudio.com/items?itemName=JFrog.jfrog-vscode-extension)
+
+> Adds JFrog Xray scanning of project dependencies to your VS Code IDE. It allows developers to view panels displaying vulnerability information about the components and their dependencies directly in their VS Code IDE. The extension also allows developers to track the status of the code while it is being built, tested and scanned on the CI server.
+
+![JFrog](screenshots/jfrog.png)
 
 ## [Mysti](https://marketplace.visualstudio.com/items?itemName=DeepMyst.mysti)
 
@@ -1113,11 +1103,16 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 ![Mysti](./screenshots/mysti.gif)
 
+## [Output Colorizer](https://marketplace.visualstudio.com/items?itemName=IBM.output-colorizer)
+> Syntax highlighting for the VS Code Output Panel and log files
+
+![IBM.output-colorizer](screenshots/ibm-output-colorizer.jpg)
+
 ## [Password Generator](https://marketplace.visualstudio.com/items?itemName=ftonato.password-generator)
 
 > Create a secure password using our generator tool. Help prevent a security threat by getting a strong password today.
 
-![Password Generator](https://raw.githubusercontent.com/ftonato/vscode-password-generator/master/preview.gif)
+![Password Generator](screenshots/password-generator.gif)
 
 ## [PlatformIO IDE](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide)
 
@@ -1127,71 +1122,49 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 > Polaroid for your code 📸.
 
-![Make a polaroid image of your code animation](https://raw.githubusercontent.com/octref/polacode/master/demo/usage.gif)
-
-## [carbon-now-sh](https://marketplace.visualstudio.com/items?itemName=ericadamski.carbon-now-sh)
- > Send your code to [carbon.now.sh](https://carbon.now.sh).
- ![Send your code to carbon.now.sh animation](https://user-images.githubusercontent.com/6516758/46617867-df765680-caeb-11e8-8899-95778cdcceb7.gif)
+![Make a polaroid image of your code animation](screenshots/make-a-polaroid-image-of-your-code-animation.gif)
 
 ## [Quokka](https://marketplace.visualstudio.com/items?itemName=WallabyJs.quokka-vscode)
 
 > Rapid prototyping playground for JavaScript and TypeScript in VS Code, with access to your project's files, inline reporting, code coverage and rich output formatting.
 
-![Integrated JavaScript/TypeScript playground animation](https://quokkajs.com/assets/img/main-video.gif)
+![Integrated JavaScript/TypeScript playground animation](screenshots/integrated-javascript-typescript-playground-animation.gif)
 
 ## [Runner](https://marketplace.visualstudio.com/items?itemName=mattn.Runner)
 
 > Run various scripts right from VS Code
 
-![Run various scripts right from VS Code animation](https://raw.githubusercontent.com/mattn/vscode-runner/master/images/screenshot.gif)
-
-## [SVG](https://marketplace.visualstudio.com/items?itemName=jock.svg)
-
-> A Powerful SVG Language Support Extension(beta). Almost all the features you need to handle SVG.
-
-![SVG](https://raw.githubusercontent.com/lishu/vscode-svg/master/images/f1.png)
-
-## [Text Marker (Highlighter)](https://marketplace.visualstudio.com/items?itemName=ryu1kn.text-marker)
-
-> Highlight multiple text patterns with different colors at the same time. Highlighting a single text pattern can be done with the editor's search functionality, but it cannot highlight multiple patterns at the same time, and this is where this extension comes handy.
-
-![Text Marker (Highlighter)](https://raw.githubusercontent.com/ryu1kn/vscode-text-marker/master/images/animations/public.gif)
-
-## [Interface generator](https://marketplace.visualstudio.com/items?itemName=dotup.dotup-vscode-interface-generator)
-
-> Quickly generate interface definitions from typescript class
-
-![Interface generator](https://raw.githubusercontent.com/dotupNET/dotup-vscode-interface-generator/master/images/video2.gif)
-
-## [JFrog](https://marketplace.visualstudio.com/items?itemName=JFrog.jfrog-vscode-extension)
-
-> Adds JFrog Xray scanning of project dependencies to your VS Code IDE. It allows developers to view panels displaying vulnerability information about the components and their dependencies directly in their VS Code IDE. The extension also allows developers to track the status of the code while it is being built, tested and scanned on the CI server.
-
-![JFrog](https://raw.githubusercontent.com/jfrog/jfrog-vscode-extension/master/resources/readme/introduction.png)
+![Run various scripts right from VS Code animation](screenshots/run-various-scripts-right-from-vs-code-animation.gif)
 
 ## [SARIF Explorer](https://marketplace.visualstudio.com/items?itemName=trailofbits.sarif-explorer)
 
 > Triage static-analysis results from SARIF files: view, group, filter and annotate findings. By Trail of Bits.
 
-## [Document Viewer](https://marketplace.visualstudio.com/items?itemName=SyncfusionInc.Document-Viewer-VSCode-Extensions)
+## [SFTP](https://marketplace.visualstudio.com/items?itemName=Natizyskunk.sftp)
 
-> View Word, Excel, PDF, Markdown and CSV files directly inside VS Code.
+> Sync files to a remote server over SFTP/FTP, with upload-on-save, diff and remote browsing. Maintained successor to the original liximomo SFTP extension.
+
+## [SVG](https://marketplace.visualstudio.com/items?itemName=jock.svg)
+
+> A Powerful SVG Language Support Extension(beta). Almost all the features you need to handle SVG.
+
+![SVG](screenshots/svg.png)
+
+## [Text Marker (Highlighter)](https://marketplace.visualstudio.com/items?itemName=ryu1kn.text-marker)
+
+> Highlight multiple text patterns with different colors at the same time. Highlighting a single text pattern can be done with the editor's search functionality, but it cannot highlight multiple patterns at the same time, and this is where this extension comes handy.
+
+![Text Marker (Highlighter)](screenshots/text-marker-highlighter.gif)
 
 # Themes
 
-## UI
-
-If you're feeling brave, there are at least two custom UIs for VS Code:
-
-- [Essence](https://github.com/essence-language/vscode-extension)
-
 ## Syntax
 
-### [2077 theme by Endormi](https://vscodethemes.com/e/Endormi.2077-theme)
+### [2077 theme by Endormi](https://marketplace.visualstudio.com/items?itemName=Endormi.2077-theme)
 
 Cyberpunk 2077 inspired theme
 
-<a href="https://vscodethemes.com/e/Endormi.2077-theme">
+<a href="https://marketplace.visualstudio.com/items?itemName=Endormi.2077-theme">
   <img src="./themes/screenshots/endormi.2077-theme.png" width="600" />
 </a>
 
@@ -1211,14 +1184,6 @@ Dark VSCode theme inspired by Japanese traditional colors and the poetry compose
   <img src="./themes/screenshots/wart.ariake-dark.png" width="600" />
 </a>
 
-### [Atom One Dark Theme by Mahmoud Ali](https://vscodethemes.com/e/akamud.vscode-theme-onedark)
-
-One Dark Theme based on Atom.
-
-<a href="https://vscodethemes.com/e/akamud.vscode-theme-onedark">
-  <img src="./themes/screenshots/akamud.vscode-theme-onedark.png" width="600" />
-</a>
-
 ### [Atomize by emroussel](https://vscodethemes.com/e/emroussel.atomize-atom-one-dark-theme)
 
 A detailed and accurate Atom One Dark Theme.
@@ -1227,20 +1192,20 @@ A detailed and accurate Atom One Dark Theme.
   <img src="./themes/screenshots/atomize.png" width="600" />
 </a>
 
+### [Atom One Dark Theme by Mahmoud Ali](https://vscodethemes.com/e/akamud.vscode-theme-onedark)
+
+One Dark Theme based on Atom.
+
+<a href="https://vscodethemes.com/e/akamud.vscode-theme-onedark">
+  <img src="./themes/screenshots/akamud.vscode-theme-onedark.png" width="600" />
+</a>
+
 ### [Ayu by teabyii](https://vscodethemes.com/e/teabyii.ayu)
 
 A simple theme with bright colors and comes in three versions — dark, light and mirage for all day long comfortable work.
 
 <a href="https://vscodethemes.com/e/teabyii.ayu">
   <img src="./themes/screenshots/teabyii.ayu.png" width="600" />
-</a>
-
-### [Borealis Theme by Alexander Eckert](https://vscodethemes.com/e/eckertalex.borealis)
-
-VS Code theme inspired by the calm colors of the aurora borealis in Alaska.
-
-<a href="https://vscodethemes.com/e/eckertalex.borealis">
-  <img src="./themes/screenshots/eckertalex.borealis.png" width="600" />
 </a>
 
 ### [Captain Sweetheart by ultradracula](https://vscodethemes.com/e/ultradracula.captain-sweetheart)
@@ -1323,20 +1288,36 @@ An elegant and juicy material-like theme for Visual Studio Code.
   <img src="./themes/screenshots/whizkydee.material-palenight-theme.png" width="600" />
 </a>
 
-### [Material Theme by Mattia Astorino](https://vscodethemes.com/e/Equinusocio.vsc-material-theme)
+### [Monokai Pro by monokai (commercial)](https://vscodethemes.com/e/monokai.theme-monokai-pro-vscode)
 
-The most epic theme now for Visual Studio Code.
+Beautiful functionality for professional developers, from the author of the original Monokai color scheme.
 
-<a href="https://vscodethemes.com/e/Equinusocio.vsc-material-theme">
-  <img src="./themes/screenshots/Equinusocio.vsc-material-theme.png" width="600" />
+<a href="https://vscodethemes.com/e/monokai.theme-monokai-pro-vscode">
+  <img src="./themes/screenshots/1079cc76.png" width="600" />
 </a>
 
-### [Mno by u29dc](https://vscodethemes.com/e/u29dc.mno)
+### [Night Owl by Sarah Drasner](https://vscodethemes.com/e/sdras.night-owl)
 
-Minimal monochrome theme.
+A VS Code theme for the night owls out there. Works well in the daytime, too, but this theme is fine-tuned for those of us who like to code late into the night. Color choices have taken into consideration what is accessible to people with color blindness and in low-light circumstances. Decisions were also based on meaningful contrast for reading comprehension and for optimal razzle dazzle. ✨
 
-<a href="https://vscodethemes.com/e/u29dc.mno">
-  <img src="./themes/screenshots/u29dc.mno.png" width="600" />
+<a href="https://marketplace.visualstudio.com/items?itemName=sdras.night-owl">
+  <img src="./themes/screenshots/night-owl.png" width="600" />
+</a>
+
+### [Niketa Theme by Dejan Toteff](https://marketplace.visualstudio.com/items?itemName=selfrefactor.Niketa-theme)
+
+Collection of 18 light themes separated in 4 groups by background's brightness.
+
+<a href="https://marketplace.visualstudio.com/items?itemName=selfrefactor.Niketa-theme">
+  <img src="./themes/screenshots/niketa-theme.png" width="600" />
+</a>
+
+### [Nord by arcticicestudio](https://vscodethemes.com/e/arcticicestudio.nord-visual-studio-code)
+
+An arctic, north-bluish clean and elegant Visual Studio Code theme.
+
+<a href="https://vscodethemes.com/e/arcticicestudio.nord-visual-studio-code">
+  <img src="./themes/screenshots/arcticicestudio.nord-visual-studio-code.png" width="600" />
 </a>
 
 ### [Omni by Rocketseat](https://vscodethemes.com/e/rocketseat.theme-omni)
@@ -1344,7 +1325,7 @@ Minimal monochrome theme.
 A dark theme with vibrant colors by Rocketseat.
 
 <a href="https://marketplace.visualstudio.com/items?itemName=rocketseat.theme-omni">
-  <img src="https://storage.googleapis.com/golden-wind/github/omni/omni.png" width="600" />
+  <img src="./themes/screenshots/omni-by-rocketseat.png" width="600" />
 </a>
 
 ### [One Dark Pro by Binaryify](https://vscodethemes.com/e/zhuangtongfa.Material-theme/one-dark-pro)
@@ -1363,22 +1344,6 @@ A popular free Monokai theme for Visual Studio Code, blending Monokai with Atom'
   <img src="./themes/screenshots/azemoh.one-monokai.png" width="600" />
 </a>
 
-### [Monokai Pro by monokai (commercial)](https://vscodethemes.com/e/monokai.theme-monokai-pro-vscode)
-
-Beautiful functionality for professional developers, from the author of the original Monokai color scheme.
-
-<a href="https://vscodethemes.com/e/monokai.theme-monokai-pro-vscode">
-  <img src="./themes/screenshots/1079cc76.png" width="600" />
-</a>
-
-### [Night Owl by Sarah Drasner](https://vscodethemes.com/e/sdras.night-owl)
-
-A VS Code theme for the night owls out there. Works well in the daytime, too, but this theme is fine-tuned for those of us who like to code late into the night. Color choices have taken into consideration what is accessible to people with color blindness and in low-light circumstances. Decisions were also based on meaningful contrast for reading comprehension and for optimal razzle dazzle. ✨
-
-<a href="https://marketplace.visualstudio.com/items?itemName=sdras.night-owl">
-  <img src="./themes/screenshots/night-owl.png" width="600" />
-</a>
-
 ### [Plastic by Will Stone](https://vscodethemes.com/e/will-stone.plastic)
 
 A simple theme.
@@ -1387,20 +1352,12 @@ A simple theme.
   <img src="./themes/screenshots/will-stone.plastic.png" width="600" />
 </a>
 
-### [Nord by arcticicestudio](https://vscodethemes.com/e/arcticicestudio.nord-visual-studio-code)
-
-An arctic, north-bluish clean and elegant Visual Studio Code theme.
-
-<a href="https://vscodethemes.com/e/arcticicestudio.nord-visual-studio-code">
-  <img src="./themes/screenshots/arcticicestudio.nord-visual-studio-code.png" width="600" />
-</a>
-
 ### [Rainglow by Dayle Rees](https://vscodethemes.com/e/daylerees.rainglow)
 
 Collection of 320+ beautiful syntax and UI themes.
 
 <a href="https://vscodethemes.com/e/daylerees.rainglow">
-  <img src="https://raw.githubusercontent.com/rainglow/examples/master/vscode/gloom-contrast.png" width="600" />
+  <img src="./themes/screenshots/rainglow-by-dayle-rees.png" width="600" />
 </a>
 
 ### [Relaxed Theme by Michael Kühnel](https://vscodethemes.com/e/mischah.relaxed-theme)
@@ -1427,12 +1384,12 @@ A dark syntax/workbench theme for Visual Studio Code - optimized for SCSS, HTML,
   <img src="./themes/screenshots/slime.png" width="600" />
 </a>
 
-### [Niketa Theme by Dejan Toteff](https://vscodethemes.com/e/selfrefactor.niketa-theme)
+### [Vira Theme by Vira](https://vscodethemes.com/e/vira.vsc-vira-theme)
 
- Collection of 18 light themes separated in 4 groups by background's brightness.
+Official successor to Material Theme, with a set of dark themes designed to reduce visual noise in long coding sessions.
 
- <a href="https://vscodethemes.com/e/mischah.relaxed-theme">
-  <img src="./themes/screenshots/niketa-theme.png" width="600" />
+<a href="https://vscodethemes.com/e/vira.vsc-vira-theme">
+  <img src="./themes/screenshots/vira.vsc-vira-theme.png" width="600" />
 </a>
 
 # People to Follow
@@ -1459,7 +1416,6 @@ A list of Twitter accounts for various people in the VS Code Community
 
 ## Documentation
 
-- [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments) - The Better Comments extension will help you create more human-friendly comments in your code.
 - [Visual Studio Code API](https://code.visualstudio.com/api) section of [Official Documentation](https://code.visualstudio.com/docs)
 
 ## Libraries
@@ -1468,17 +1424,14 @@ A list of Twitter accounts for various people in the VS Code Community
 
 ## Tools
 
-- [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare) - Visual Studio Live Share enables you to collaboratively edit and debug with others in real time, regardless what programming languages you're using or app types you're building.
 - [Online TextMate Themes Editor](https://el-angel.github.io/theme-editor/) - since VS Code supports TextMate themes, you can create them in this online editor and then create a new VS Code package using [Yo Code](https://code.visualstudio.com/docs/extensions/yocode) tool
 - [Yo Code - Extension Generator](https://code.visualstudio.com/docs/extensions/yocode)
 - [Open in Code](https://github.com/sozercan/OpenInCode) - macOS Finder toolbar app to open current folder in Visual Studio Code
 
-![macOS Finder toolbar app to open current folder in Visual Studio Code animation](https://camo.githubusercontent.com/edbae5fe27d6c7af23218e60cb07e3a5061bbbab/687474703a2f2f692e696d6775722e636f6d2f4c6d56484978572e676966)
+![macOS Finder toolbar app to open current folder in Visual Studio Code animation](screenshots/macos-finder-toolbar-app-to-open-current-folder-in-visual-studio-code-animation.gif)
 
 - [Themer](https://themer.dev) - Easily create your own theme for VS Code (and matching ones for your other tools).
 - [Azure Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-node-azure-pack) - Microsoft's official Azure extension pack, bundling the core Azure extensions for working with Azure resources directly from VS Code.
-
-- [Mark down preview](https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced) - Markdown Preview Enhanced is an extension that provides you with many useful functionalities such as automatic scroll sync, math typesetting, mermaid, PlantUML, pandoc, PDF export, code chunk, presentation writer, etc. A lot of its ideas are inspired by Markdown Preview Plus and RStudio Markdown.
 
 # Online Courses
 
