@@ -74,6 +74,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [POV-Ray](#pov-ray)
   - [Python](#python)
     - [TensorFlow](#tensorflow)
+  - [R](#r)
   - [ReasonML](#reasonml)
   - [Ruby](#ruby)
   - [Rust](#rust)
@@ -104,6 +105,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [GitLink](#gitlink)
   - [Git Project Manager](#git-project-manager)
   - [Gradle Tasks](#gradle-tasks)
+  - [Hex Editor](#hex-editor)
   - [httpYac](#httpyac)
   - [i18n Ally](#i18n-ally)
   - [Import Cost](#import-cost)
@@ -137,6 +139,8 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [twinny](#twinny)
   - [Typescript Destructure](#typescript-destructure)
   - [WakaTime](#wakatime)
+- [Pair programming](#pair-programming)
+  - [Live Share](#live-share)
 - [Formatting & Beautification](#formatting--beautification)
   - [Auto Rename Tag](#auto-rename-tag)
   - [Better Align](#better-align)
@@ -564,11 +568,16 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 ## Python
 
 - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) - Linting, Debugging (multi threaded, web apps), Intellisense, auto-completion, code formatting, snippets, unit testing, and more.
+- [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance) - Microsoft's fast, feature-rich language server for Python (type checking, IntelliSense, auto-imports).
 - [Ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) - An extremely fast Python linter and formatter by Astral.
 
 ### TensorFlow
 
 - [TensorFlow Snippets](https://marketplace.visualstudio.com/items?itemName=vahidk.tensorflow-snippets) - This extension includes a set of useful code snippets for developing TensorFlow models in Visual Studio Code.
+
+## R
+
+- [R](https://marketplace.visualstudio.com/items?itemName=REditorSupport.r) - R language support with IntelliSense, debugging, R terminal, plot viewer and more.
 
 ## ReasonML
 
@@ -702,6 +711,10 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 > Run gradle tasks in VS Code.
 
 ![Gradle Tasks](screenshots/gradle-tasks.png)
+
+## [Hex Editor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.hexeditor)
+
+> Microsoft's hex editor for viewing and editing binary files.
 
 ## [httpYac](https://marketplace.visualstudio.com/items?itemName=anweber.vscode-httpyac)
 
@@ -885,6 +898,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 ## [WakaTime](https://marketplace.visualstudio.com/items?itemName=WakaTime.vscode-wakatime)
 
 > Automatic time tracker and productivity dashboard showing how long you coded in each project, file, branch, and language.
+
+# Pair programming
+
+## [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)
+
+> Visual Studio Live Share enables you to collaboratively edit and debug with others in real time, regardless what programming languages you're using or app types you're building.
 
 # Formatting & Beautification
 
@@ -1369,7 +1388,6 @@ A list of Twitter accounts for various people in the VS Code Community
 
 ## Tools
 
-- [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare) - Visual Studio Live Share enables you to collaboratively edit and debug with others in real time, regardless what programming languages you're using or app types you're building.
 - [Online TextMate Themes Editor](https://el-angel.github.io/theme-editor/) - since VS Code supports TextMate themes, you can create them in this online editor and then create a new VS Code package using [Yo Code](https://code.visualstudio.com/docs/extensions/yocode) tool
 - [Yo Code - Extension Generator](https://code.visualstudio.com/docs/extensions/yocode)
 - [Open in Code](https://github.com/sozercan/OpenInCode) - macOS Finder toolbar app to open current folder in Visual Studio Code
