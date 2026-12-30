@@ -1125,6 +1125,8 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 > Run the current file or selection in 30+ languages with Ctrl+Alt+N. Code runs in the integrated terminal, so input works, and run commands defined in a project's `.vscode/settings.json` are only used after you approve them.
 
+![Voluma Run](https://voluma-labs.github.io/voluma-run-demo.gif)
+
 # Themes
 
 ## Syntax
