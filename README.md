@@ -249,11 +249,11 @@ Language packages extend the editor with syntax highlighting and/or snippets for
 - [Bolt](https://marketplace.visualstudio.com/items?itemName=smkamranqadri.vscode-bolt-language)
 - [Bond](https://marketplace.visualstudio.com/items?itemName=yiwwan.vscode-bond)
 - [CMake](https://marketplace.visualstudio.com/items?itemName=twxs.cmake)
+- [Container Tools](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-containers)
 - [Dart](https://marketplace.visualstudio.com/items?itemName=Dart-Code.dart-code)
-- [Dockerfile](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
 - [EJS](https://marketplace.visualstudio.com/items?itemName=QassimFarid.ejs-language-support)
 - [Elixir](https://marketplace.visualstudio.com/items?itemName=mjmcloug.vscode-elixir)
-- [Elm](https://marketplace.visualstudio.com/items?itemName=sbrink.elm)
+- [Elm](https://marketplace.visualstudio.com/items?itemName=Elmtooling.elm-ls-vscode)
 - [Erlang](https://marketplace.visualstudio.com/items?itemName=pgourlain.erlang)
 - [F#](https://marketplace.visualstudio.com/items?itemName=Ionide.Ionide-fsharp)
 - [Flatbuffers](https://marketplace.visualstudio.com/items?itemName=gaborv.flatbuffers)
@@ -264,7 +264,7 @@ Language packages extend the editor with syntax highlighting and/or snippets for
 - [Julia](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia)
 - [KL](https://marketplace.visualstudio.com/items?itemName=melmass.kl)
 - [Kotlin](https://marketplace.visualstudio.com/items?itemName=mathiasfrohlich.Kotlin)
-- [LaTeX](https://marketplace.visualstudio.com/items?itemName=torn4dom4n.latex-support)
+- [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop)
 - [MATLAB](https://marketplace.visualstudio.com/items?itemName=MathWorks.language-matlab)
 - [Mason](https://marketplace.visualstudio.com/items?itemName=viatsko.html-mason)
 - [openHAB](https://marketplace.visualstudio.com/items?itemName=openhab.openhab)
@@ -280,6 +280,7 @@ Language packages extend the editor with syntax highlighting and/or snippets for
 - [Swift](https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode)
 - [VEX](https://marketplace.visualstudio.com/items?itemName=melmass.vex)
 - [Wenyan](https://github.com/antfu/wenyan-lang-vscode)
+- [YAML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml)
 - [Zephir](https://marketplace.visualstudio.com/items?itemName=zephir-lang.zephir)
 
 # Migrating from other editors
@@ -434,8 +435,6 @@ Unlike some other editors, VS Code supports IntelliSense, linting, outline out-o
 ![TS/JS postfix completion demo](https://raw.githubusercontent.com/ipatalas/vscode-postfix-ts/master/images/demo-multiline.gif)
 
 - [Babel JavaScript](https://marketplace.visualstudio.com/items?itemName=mgmcdermott.vscode-language-babel)
-- [Visual Studio IntelliCode](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode) - This extension provides AI-assisted development features including autocomplete and other insights based on understanding your code context.
-![Visual Studio IntelliCode](https://docs.microsoft.com/en-us/visualstudio/intellicode/media/python-intellicode.gif)
 
 See the difference between these two [here](https://github.com/michaelgmcd/vscode-language-babel/issues/1)
 
@@ -587,6 +586,7 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 ## Python
 
 - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) - Linting, Debugging (multi threaded, web apps), Intellisense, auto-completion, code formatting, snippets, unit testing, and more.
+- [Ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) - An extremely fast Python linter and formatter by Astral.
 
 ### TensorFlow
 
