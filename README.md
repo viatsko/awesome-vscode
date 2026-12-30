@@ -73,6 +73,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
     - [Other extensions](#other-extensions)
     - [Read more](#read-more)
   - [POV-Ray](#pov-ray)
+  - [PowerShell](#powershell)
   - [Python](#python)
     - [TensorFlow](#tensorflow)
   - [R](#r)
@@ -116,6 +117,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Keploy](#keploy)
   - [Live Server](#live-server)
   - [Microsoft Edge Tools](#microsoft-edge-tools)
+  - [MongoDB for VS Code](#mongodb-for-vs-code)
   - [ngrok for VSCode](#ngrok-for-vscode)
   - [npm Intellisense](#npm-intellisense)
   - [Parameter Hints](#parameter-hints)
@@ -131,6 +133,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Remote Development](#remote-development)
   - [REST Client](#rest-client)
   - [SemanticDiff](#semanticdiff)
+  - [SonarQube for IDE](#sonarqube-for-ide)
   - [Text Power Tools](#text-power-tools)
   - [Timing](#timing)
   - [Todo Tree](#todo-tree)
@@ -351,6 +354,7 @@ Unlike some other editors, VS Code supports IntelliSense, linting, outline out-o
 
 - [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) - C/C++ IntelliSense, debugging and code browsing by [Microsoft](https://www.microsoft.com); see the [official docs](https://code.visualstudio.com/docs/languages/cpp)
 - [Clangd](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd) - Provides C/C++ language IDE features for VS Code using clangd: code completion, compile errors and warnings, go-to-definition and cross references, include management, code formatting, simple refactorings.
+- [CodeLLDB](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb) - Native debugger based on LLDB for C++, Rust and other compiled languages.
 
 #### More
 
@@ -416,6 +420,7 @@ Unlike some other editors, VS Code supports IntelliSense, linting, outline out-o
 - [Maven for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-maven)
 
 - [Lombok](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-lombok)
+- [Spring Boot Tools](https://marketplace.visualstudio.com/items?itemName=vmware.vscode-spring-boot) - Spring Boot application development support (VMware).
 
 ## JavaScript
 
@@ -426,6 +431,8 @@ Unlike some other editors, VS Code supports IntelliSense, linting, outline out-o
 - [Babel JavaScript](https://marketplace.visualstudio.com/items?itemName=mgmcdermott.vscode-language-babel)
 
 See the difference between these two [here](https://github.com/michaelgmcd/vscode-language-babel/issues/1)
+
+- [Playwright Test for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright) - Run, debug and record Playwright end-to-end tests (Microsoft).
 
 ### Linters
 
@@ -573,6 +580,10 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 - [POV-Ray](https://marketplace.visualstudio.com/items?itemName=jmaxwilson.vscode-povray) - Persistence of Vision Ray Tracer (POV-Ray) Extension, includes Syntax Highlighting and Snippets for common POV-Ray scene elements, Render the current scene from within Visual Studio Code
 
 ![Animated GIF of POV-Ray in Visual Studio Code](screenshots/animated-gif-of-pov-ray-in-visual-studio-code.gif)
+
+## PowerShell
+
+- [PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell) - Official PowerShell language support, IntelliSense and debugging (Microsoft).
 
 ## Python
 
@@ -772,6 +783,10 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 
 > Use the Microsoft Edge browser's DevTools (Elements, Network, Console) and an in-editor browser preview directly inside VS Code.
 
+## [MongoDB for VS Code](https://marketplace.visualstudio.com/items?itemName=mongodb.mongodb-vscode)
+
+> Connect to MongoDB, browse collections and run queries in playgrounds.
+
 ## [ngrok for VSCode](https://marketplace.visualstudio.com/items?itemName=philnash.ngrok-for-vscode)
 
 > ngrok allows you to expose a web server running on your local machine to the internet. Just tell ngrok what port your web server is listening on. This extension allows you to control [ngrok](https://ngrok.com/) from the VSCode command palette
@@ -856,6 +871,10 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 ## [SemanticDiff](https://marketplace.visualstudio.com/items?itemName=semanticdiff.semanticdiff)
 
 > Language-aware diffs that ignore formatting-only changes and highlight the meaningful edits.
+
+## [SonarQube for IDE](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode)
+
+> Detects bugs, code smells and security issues in real time across many languages (formerly SonarLint).
 
 ## [Text Power Tools](https://marketplace.visualstudio.com/items?itemName=qcz.text-power-tools)
 
