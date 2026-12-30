@@ -183,6 +183,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [SFTP](#sftp)
   - [SVG](#svg)
   - [Text Marker (Highlighter)](#text-marker-highlighter)
+  - [Voluma Run](#voluma-run)
 - [Themes](#themes)
   - [Syntax](#syntax-1)
     - [2077 theme by Endormi](#2077-theme-by-endormi)
@@ -1119,6 +1120,10 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > Highlight multiple text patterns with different colors at the same time. Highlighting a single text pattern can be done with the editor's search functionality, but it cannot highlight multiple patterns at the same time, and this is where this extension comes handy.
 
 ![Text Marker (Highlighter)](screenshots/text-marker-highlighter.gif)
+
+## [Voluma Run](https://marketplace.visualstudio.com/items?itemName=voluma-labs.voluma-run)
+
+> Run the current file or selection in 30+ languages with Ctrl+Alt+N. Code runs in the integrated terminal, so input works, and run commands defined in a project's `.vscode/settings.json` are only used after you approve them.
 
 # Themes
 
