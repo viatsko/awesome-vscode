@@ -46,6 +46,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [CSS](#css)
     - [CSS Peek](#css-peek)
   - [Go](#go)
+  - [GraphQL](#graphql)
   - [Groovy](#groovy)
   - [Haskell](#haskell)
   - [HLSL](#hlsl)
@@ -63,6 +64,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
     - [Markdown Emoji](#markdown-emoji)
     - [Markdown Preview Enhanced](#markdown-preview-enhanced)
     - [MEO](#meo)
+  - [OCaml / ReasonML](#ocaml--reasonml)
   - [PHP](#php)
     - [PHP Tools](#php-tools)
     - [IntelliSense](#intellisense)
@@ -75,13 +77,12 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [POV-Ray](#pov-ray)
   - [PowerShell](#powershell)
   - [Python](#python)
-    - [TensorFlow](#tensorflow)
   - [R](#r)
-  - [ReasonML](#reasonml)
   - [Ruby](#ruby)
   - [Rust](#rust)
   - [Shell](#shell)
   - [Terraform](#terraform)
+  - [Zig](#zig)
 - [GitHub](#github)
   - [GistPad](#gistpad)
   - [GitHub Actions](#github-actions)
@@ -202,6 +203,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
     - [Edge by Bogdan Lazar](#edge-by-bogdan-lazar)
     - [Eva Theme by fisheva](#eva-theme-by-fisheva)
     - [Fairy Floss by nopjmp and sailorhg](#fairy-floss-by-nopjmp-and-sailorhg)
+    - [GitHub Theme by GitHub](#github-theme-by-github)
     - [GitHub Theme by Thomas Pink](#github-theme-by-thomas-pink)
     - [Jellybeans Theme by Dimitar Nonov](#jellybeans-theme-by-dimitar-nonov)
     - [Material Palenight Theme by whizkydee](#material-palenight-theme-by-whizkydee)
@@ -398,6 +400,10 @@ Unlike some other editors, VS Code supports IntelliSense, linting, outline out-o
 
 - [Go](https://marketplace.visualstudio.com/items?itemName=golang.Go) - Rich language support for the Go language.
 
+## GraphQL
+
+- [GraphQL: Language Feature Support](https://marketplace.visualstudio.com/items?itemName=GraphQL.vscode-graphql) - GraphQL syntax highlighting, validation, autocomplete and go-to-definition (GraphQL Foundation).
+
 ## Groovy
 
 - [VsCode Groovy Lint](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-groovy-lint) - Groovy lint, format, prettify and auto-fix
@@ -507,6 +513,10 @@ With MATLAB installed:
 
 > A markdown editor with a single-tab live/source toggle for distraction-free writing.
 
+## OCaml / ReasonML
+
+- [OCaml Platform](https://marketplace.visualstudio.com/items?itemName=ocamllabs.ocaml-platform) - Official OCaml and ReasonML language support.
+
 ## PHP
 
 ### [PHP Tools](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.phptools-vscode)
@@ -587,22 +597,15 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 
 ## Python
 
+- [Data Wrangler](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.datawrangler) - Explore, clean and transform data frames with a visual interface (Microsoft).
 - [Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter) - Jupyter notebook support, interactive programming and computing (Microsoft).
 - [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance) - Microsoft's fast, feature-rich language server for Python (type checking, IntelliSense, auto-imports).
 - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) - Linting, Debugging (multi threaded, web apps), Intellisense, auto-completion, code formatting, snippets, unit testing, and more.
 - [Ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) - An extremely fast Python linter and formatter by Astral.
 
-### TensorFlow
-
-- [TensorFlow Snippets](https://marketplace.visualstudio.com/items?itemName=vahidk.tensorflow-snippets) - This extension includes a set of useful code snippets for developing TensorFlow models in Visual Studio Code.
-
 ## R
 
 - [R](https://marketplace.visualstudio.com/items?itemName=REditorSupport.r) - R language support with IntelliSense, debugging, R terminal, plot viewer and more.
-
-## ReasonML
-
-- [ReasonML](https://marketplace.visualstudio.com/items?itemName=jaredly.reason-vscode) - Intellisense, code formatting, refactoring, code lens and more
 
 ## Ruby
 
@@ -614,11 +617,15 @@ To enable Emmet support in .twig files, you'll need to have the following in you
 
 ## Shell
 
-- [autocomplate-shell](https://marketplace.visualstudio.com/items?itemName=truman.autocomplate-shell)
+- [ShellCheck](https://marketplace.visualstudio.com/items?itemName=timonwong.shellcheck) - Integrates ShellCheck to lint shell scripts.
 
 ## Terraform
 
 - [Terraform](https://marketplace.visualstudio.com/items?itemName=hashicorp.terraform) - Syntax highlighting, linting, formatting, and validation for Hashicorp's Terraform
+
+## Zig
+
+- [Zig Language](https://marketplace.visualstudio.com/items?itemName=ziglang.vscode-zig) - Official Zig language support.
 
 # GitHub
 
@@ -1255,6 +1262,14 @@ A fun, purple-based pastel/candy/daydream fairyfloss theme made by sailorhg.
 
 <a href="https://vscodethemes.com/e/nopjmp.fairyfloss">
   <img src="./themes/screenshots/nopjmp.fairyfloss.png" width="600" />
+</a>
+
+### [GitHub Theme by GitHub](https://vscodethemes.com/e/GitHub.github-vscode-theme)
+
+GitHub theme for VS Code.
+
+<a href="https://vscodethemes.com/e/GitHub.github-vscode-theme">
+  <img src="./themes/screenshots/github.github-vscode-theme.png" width="600" />
 </a>
 
 ### [GitHub Theme by Thomas Pink](https://vscodethemes.com/e/thomaspink.theme-github)
