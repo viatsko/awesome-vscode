@@ -294,9 +294,9 @@ The VSCode team provides keymaps from popular editors, making the transition to 
 
 > Popular Atom key bindings for Visual Studio Code
 
-## [Migrating from Emacs](https://marketplace.visualstudio.com/items?itemName=tootone.org-mode)
+## Migrating from Emacs
 
-> **Org Mode** lets you edit `.org` outlines, promote or demote headings and cycle through TODO states in VS Code.
+> **[Org Mode](https://marketplace.visualstudio.com/items?itemName=tootone.org-mode)** lets you edit `.org` outlines, promote or demote headings and cycle through TODO states in VS Code.
 
 [Demo: changing a TODO state in Org Mode](https://raw.githubusercontent.com/vscode-org-mode/vscode-org-mode/master/img/screenshots/04_cycle_todo_status.gif)
 
