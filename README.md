@@ -1097,6 +1097,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 ![JFrog](screenshots/jfrog.png)
 
+## [Kanti Tiny - Offline Text to Speech](https://marketplace.visualstudio.com/items?itemName=kantiai.kanti-tts)
+
+> Your editor says out loud when a long build is done, whether it passed, and what the first error is. It also reads the selected text. The English voice runs on your computer, without an account or an API key.
+
+![Kanti Tiny - Offline Text to Speech](https://raw.githubusercontent.com/kantiai/kanti-tts-vscode/main/preview.png)
+
 ## [Mysti](https://marketplace.visualstudio.com/items?itemName=DeepMyst.mysti)
 
 > Multi-agent AI coding assistant for working with several coding agents in one VS Code conversation.
