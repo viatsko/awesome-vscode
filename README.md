@@ -184,6 +184,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [Polacode](#polacode)
   - [Quokka](#quokka)
   - [Runner](#runner)
+  - [Saetta AI Code](#saetta-ai-code)
   - [SARIF Explorer](#sarif-explorer)
   - [SFTP](#sftp)
   - [SVG](#svg)
@@ -1135,6 +1136,10 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > Run various scripts right from VS Code
 
 ![Run various scripts right from VS Code animation](screenshots/run-various-scripts-right-from-vs-code-animation.gif)
+
+## [Saetta AI Code](https://marketplace.visualstudio.com/items?itemName=saettaai.saetta-ai-code)
+
+> Coding agent that works in the terminal beside your code. Ask about selected lines, fix an error, review a change, and undo the last task. Needs a paid plan.
 
 ## [SARIF Explorer](https://marketplace.visualstudio.com/items?itemName=trailofbits.sarif-explorer)
 
