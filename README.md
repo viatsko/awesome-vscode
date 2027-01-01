@@ -191,6 +191,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>.
   - [SFTP](#sftp)
   - [SVG](#svg)
   - [Text Marker (Highlighter)](#text-marker-highlighter)
+  - [ZeroCI](#zeroci)
 - [Themes](#themes)
   - [Syntax](#syntax-1)
     - [2077 theme by Endormi](#2077-theme-by-endormi)
@@ -1172,6 +1173,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > Highlight multiple text patterns with different colors at the same time. Highlighting a single text pattern can be done with the editor's search functionality, but it cannot highlight multiple patterns at the same time, and this is where this extension comes handy.
 
 ![Text Marker (Highlighter)](screenshots/text-marker-highlighter.gif)
+
+## [ZeroCI](https://marketplace.visualstudio.com/items?itemName=liebreich-software.liebreich-zeroci)
+
+> Offline CI/CD & container security auditor for GitHub Actions workflows, Dockerfiles, and Compose files with an interactive job dependency DAG and SARIF export. 100% local, zero telemetry.
+
+![ZeroCI workflow DAG and security findings](./screenshots/zeroci.png)
 
 # Themes
 
